@@ -19,13 +19,13 @@ const ICONS = {
 const COLORS: Record<ToastType, string> = {
     success: 'bg-emerald-50 border-emerald-200 text-emerald-800',
     error: 'bg-red-50 border-red-200 text-red-800',
-    info: 'bg-blue-50 border-blue-200 text-blue-800',
+    info: 'bg-sky-50 border-sky-200 text-sky-800',
 };
 
 const ICON_COLORS: Record<ToastType, string> = {
     success: 'text-emerald-500',
     error: 'text-red-500',
-    info: 'text-blue-500',
+    info: 'text-sky-500',
 };
 
 function Toast({ toast, onDismiss }: { toast: ToastItem; onDismiss: (id: string) => void }) {

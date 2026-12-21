@@ -32,7 +32,7 @@ class SiteSettingsController extends Controller
             'whatsapp_number'            => '',
             // Footer Content
             'footer_description'         => '',
-            'footer_copyright_text'      => '© {year} NobelIQ Technologies. All rights reserved.',
+            'footer_copyright_text'      => '© {year} NobelCraft Technologies. All rights reserved.',
             // Homepage Stats
             'stat_1_number'              => '10+',
             'stat_1_label'               => 'CA Firms',

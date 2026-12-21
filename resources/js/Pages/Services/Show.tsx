@@ -65,7 +65,7 @@ const stagger = {
 };
 
 const SERVICE_COLORS = [
-    { bg: 'bg-blue-500/10', icon: 'text-[#2563EB]', border: 'hover:border-blue-500/40' },
+    { bg: 'bg-sky-500/10', icon: 'text-[#0EA5E9]', border: 'hover:border-sky-500/40' },
     { bg: 'bg-emerald-500/10', icon: 'text-[#10B981]', border: 'hover:border-emerald-500/40' },
     { bg: 'bg-violet-500/10', icon: 'text-[#6366F1]', border: 'hover:border-violet-500/40' },
     { bg: 'bg-amber-500/10', icon: 'text-[#F59E0B]', border: 'hover:border-amber-500/40' },
@@ -97,7 +97,7 @@ export default function Show({ service, relatedServices, faqs }: Props) {
 
             {/* Compact Hero */}
             <section className="relative overflow-hidden bg-gradient-to-br from-[#0F172A] via-[#1E293B] to-[#0F172A] text-white pt-14 pb-14">
-                <div className="absolute -top-40 -right-40 w-[500px] h-[500px] rounded-full bg-blue-600/10 blur-3xl pointer-events-none" />
+                <div className="absolute -top-40 -right-40 w-[500px] h-[500px] rounded-full bg-sky-600/10 blur-3xl pointer-events-none" />
                 <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
                         {/* Left Column */}
@@ -118,7 +118,7 @@ export default function Show({ service, relatedServices, faqs }: Props) {
                                 {service.name}
                             </h1>
 
-                            <p className="text-blue-200 text-base sm:text-lg mt-3 leading-relaxed">
+                            <p className="text-sky-200 text-base sm:text-lg mt-3 leading-relaxed">
                                 {service.tagline}
                             </p>
 
@@ -131,7 +131,7 @@ export default function Show({ service, relatedServices, faqs }: Props) {
 
                             <div className="mt-6 flex gap-4 flex-wrap">
                                 <Link href="/get-quote">
-                                    <Button className="bg-[#2563EB] hover:bg-[#1D4ED8] rounded-full px-8 font-semibold">
+                                    <Button className="bg-[#0EA5E9] hover:bg-[#0284C7] rounded-full px-8 font-semibold">
                                         Start Your Project
                                     </Button>
                                 </Link>
@@ -172,7 +172,7 @@ export default function Show({ service, relatedServices, faqs }: Props) {
             <section className="bg-[#F8FAFC] py-20" ref={featuresRef}>
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="text-center mb-14">
-                        <Badge variant="secondary" className="mb-3 bg-blue-50 text-[#2563EB] border-0 text-xs font-semibold uppercase tracking-wider px-4 py-1.5">
+                        <Badge variant="secondary" className="mb-3 bg-sky-50 text-[#0EA5E9] border-0 text-xs font-semibold uppercase tracking-wider px-4 py-1.5">
                             Key Features
                         </Badge>
                         <h2 className="text-3xl sm:text-4xl font-bold text-[#0F172A] tracking-tight">
@@ -213,7 +213,7 @@ export default function Show({ service, relatedServices, faqs }: Props) {
             <section className="bg-white py-20" ref={processRef}>
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="text-center mb-14">
-                        <Badge variant="secondary" className="mb-3 bg-blue-50 text-[#2563EB] border-0 text-xs font-semibold uppercase tracking-wider px-4 py-1.5">
+                        <Badge variant="secondary" className="mb-3 bg-sky-50 text-[#0EA5E9] border-0 text-xs font-semibold uppercase tracking-wider px-4 py-1.5">
                             Our Process
                         </Badge>
                         <h2 className="text-3xl sm:text-4xl font-bold text-[#0F172A] tracking-tight">
@@ -228,7 +228,7 @@ export default function Show({ service, relatedServices, faqs }: Props) {
                         <div className="relative">
                             {/* Vertical line */}
                             <motion.div
-                                className="absolute left-6 top-0 w-0.5 bg-blue-100 hidden sm:block origin-top"
+                                className="absolute left-6 top-0 w-0.5 bg-sky-100 hidden sm:block origin-top"
                                 style={{ bottom: 0 }}
                                 initial={{ scaleY: 0 }}
                                 animate={processInView ? { scaleY: 1 } : {}}
@@ -245,7 +245,7 @@ export default function Show({ service, relatedServices, faqs }: Props) {
                                     transition={{ duration: 0.5, delay: idx * 0.12 }}
                                 >
                                     {/* Step Number Bubble */}
-                                    <div className="w-12 h-12 rounded-full bg-[#2563EB] text-white flex items-center justify-center font-bold text-lg flex-shrink-0 relative z-10">
+                                    <div className="w-12 h-12 rounded-full bg-[#0EA5E9] text-white flex items-center justify-center font-bold text-lg flex-shrink-0 relative z-10">
                                         {step.step_number}
                                     </div>
 
@@ -266,7 +266,7 @@ export default function Show({ service, relatedServices, faqs }: Props) {
                 <section className="bg-[#F8FAFC] py-20" ref={relatedRef}>
                     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                         <div className="text-center mb-14">
-                            <Badge variant="secondary" className="mb-3 bg-blue-50 text-[#2563EB] border-0 text-xs font-semibold uppercase tracking-wider px-4 py-1.5">
+                            <Badge variant="secondary" className="mb-3 bg-sky-50 text-[#0EA5E9] border-0 text-xs font-semibold uppercase tracking-wider px-4 py-1.5">
                                 Explore More
                             </Badge>
                             <h2 className="text-3xl sm:text-4xl font-bold text-[#0F172A] tracking-tight">
@@ -290,16 +290,16 @@ export default function Show({ service, relatedServices, faqs }: Props) {
                                                 whileHover={{ y: -4, boxShadow: '0 14px 32px rgba(37,99,235,0.12)' }}
                                                 transition={{ type: 'spring', stiffness: 400, damping: 25 }}
                                             >
-                                                <div className={`w-10 h-10 rounded-xl ${color.bg} group-hover:bg-[#2563EB] flex items-center justify-center mb-3 transition-colors`}>
+                                                <div className={`w-10 h-10 rounded-xl ${color.bg} group-hover:bg-[#0EA5E9] flex items-center justify-center mb-3 transition-colors`}>
                                                     <ServiceIcon name={s.icon} className={`h-5 w-5 ${color.icon} group-hover:text-white transition-colors`} />
                                                 </div>
-                                                <h3 className="font-semibold text-[#0F172A] group-hover:text-[#2563EB] transition-colors mb-1">
+                                                <h3 className="font-semibold text-[#0F172A] group-hover:text-[#0EA5E9] transition-colors mb-1">
                                                     {s.name}
                                                 </h3>
                                                 <p className="text-[#0F172A]/60 text-sm leading-relaxed">
                                                     {s.tagline}
                                                 </p>
-                                                <div className="flex items-center gap-1 text-[#2563EB] mt-2">
+                                                <div className="flex items-center gap-1 text-[#0EA5E9] mt-2">
                                                     <ChevronRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
                                                 </div>
                                             </motion.div>
@@ -317,7 +317,7 @@ export default function Show({ service, relatedServices, faqs }: Props) {
                 <section className="py-20 bg-white" ref={faqsRef}>
                     <div className="max-w-3xl mx-auto px-4">
                         <div className="text-center mb-12">
-                            <Badge variant="secondary" className="mb-3 bg-blue-50 text-[#2563EB] border-0 text-xs font-semibold uppercase tracking-wider px-4 py-1.5">
+                            <Badge variant="secondary" className="mb-3 bg-sky-50 text-[#0EA5E9] border-0 text-xs font-semibold uppercase tracking-wider px-4 py-1.5">
                                 FAQ
                             </Badge>
                             <h2 className="text-3xl sm:text-4xl font-bold text-[#0F172A] tracking-tight">
@@ -336,7 +336,7 @@ export default function Show({ service, relatedServices, faqs }: Props) {
                                 >
                                     <button
                                         onClick={() => setOpenFaq(openFaq === faq.id ? null : faq.id)}
-                                        className="w-full flex items-center justify-between px-6 py-4 text-left bg-[#F8FAFC] hover:bg-blue-50 transition-colors"
+                                        className="w-full flex items-center justify-between px-6 py-4 text-left bg-[#F8FAFC] hover:bg-sky-50 transition-colors"
                                     >
                                         <span className="font-semibold text-[#0F172A]">{faq.question}</span>
                                         <motion.div animate={{ rotate: openFaq === faq.id ? 180 : 0 }} transition={{ duration: 0.25 }}>
@@ -368,7 +368,7 @@ export default function Show({ service, relatedServices, faqs }: Props) {
 
             {/* CTA — premium dark gradient with pattern */}
             <section
-                className="py-24 bg-gradient-to-br from-[#1E3A8A] via-[#2563EB] to-[#3B82F6] text-white text-center overflow-hidden relative"
+                className="py-24 bg-gradient-to-br from-[#0B2A4D] via-[#0EA5E9] to-[#0EA5E9] text-white text-center overflow-hidden relative"
                 ref={ctaRef}
             >
                 <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(255,255,255,0.08)_0%,transparent_60%)] pointer-events-none" />
@@ -399,7 +399,7 @@ export default function Show({ service, relatedServices, faqs }: Props) {
                     <div className="flex flex-col sm:flex-row gap-4 justify-center">
                         <Link href="/get-quote">
                             <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.97 }} transition={{ type: 'spring', stiffness: 300, damping: 20 }}>
-                                <Button size="lg" className="bg-white text-[#2563EB] hover:bg-gray-50 rounded-full px-10 shadow-xl shadow-blue-950/30 font-bold text-base">
+                                <Button size="lg" className="bg-white text-[#0EA5E9] hover:bg-gray-50 rounded-full px-10 shadow-xl shadow-sky-950/30 font-bold text-base">
                                     Start Your Project <ArrowRight className="ml-2 h-5 w-5" />
                                 </Button>
                             </motion.div>

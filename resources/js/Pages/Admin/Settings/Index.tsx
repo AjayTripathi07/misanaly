@@ -141,7 +141,7 @@ export default function SettingsIndex({ settings }: Props) {
                                     className={cn(
                                         'flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-sm font-medium whitespace-nowrap transition-colors text-left',
                                         activeTab === key
-                                            ? 'bg-[#2563EB] text-white shadow-sm'
+                                            ? 'bg-[#0EA5E9] text-white shadow-sm'
                                             : 'text-[#0F172A]/60 hover:bg-gray-100 hover:text-[#0F172A]',
                                     )}
                                 >
@@ -161,7 +161,7 @@ export default function SettingsIndex({ settings }: Props) {
                                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                                         <div className="space-y-1.5">
                                             <Label htmlFor="site_name">Site Name <span className="text-red-500">*</span></Label>
-                                            <Input {...field('site_name')} placeholder="NobelIQ Technologies" />
+                                            <Input {...field('site_name')} placeholder="NobelCraft Technologies" />
                                             {errors.site_name && <p className="text-xs text-red-500">{errors.site_name}</p>}
                                         </div>
                                         <div className="space-y-1.5">
@@ -173,7 +173,7 @@ export default function SettingsIndex({ settings }: Props) {
                                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                                         <div className="space-y-1.5">
                                             <Label htmlFor="email">Email</Label>
-                                            <Input type="email" {...field('email')} placeholder="hello@nobeliqtechnologies.com" />
+                                            <Input type="email" {...field('email')} placeholder="hello@nobelcraft.in" />
                                             {errors.email && <p className="text-xs text-red-500">{errors.email}</p>}
                                         </div>
                                         <div className="space-y-1.5">
@@ -220,27 +220,27 @@ export default function SettingsIndex({ settings }: Props) {
                                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                                         <div className="space-y-1.5">
                                             <Label htmlFor="facebook">Facebook</Label>
-                                            <Input {...field('facebook')} placeholder="https://facebook.com/nobeliqtechnologies" />
+                                            <Input {...field('facebook')} placeholder="https://facebook.com/nobelcrafttech" />
                                             {errors.facebook && <p className="text-xs text-red-500">{errors.facebook}</p>}
                                         </div>
                                         <div className="space-y-1.5">
                                             <Label htmlFor="twitter">Twitter / X</Label>
-                                            <Input {...field('twitter')} placeholder="https://twitter.com/nobeliqtechnologies" />
+                                            <Input {...field('twitter')} placeholder="https://twitter.com/nobelcrafttech" />
                                             {errors.twitter && <p className="text-xs text-red-500">{errors.twitter}</p>}
                                         </div>
                                         <div className="space-y-1.5">
                                             <Label htmlFor="linkedin">LinkedIn</Label>
-                                            <Input {...field('linkedin')} placeholder="https://linkedin.com/company/nobeliqtechnologies" />
+                                            <Input {...field('linkedin')} placeholder="https://linkedin.com/company/nobelcrafttech" />
                                             {errors.linkedin && <p className="text-xs text-red-500">{errors.linkedin}</p>}
                                         </div>
                                         <div className="space-y-1.5">
                                             <Label htmlFor="instagram">Instagram</Label>
-                                            <Input {...field('instagram')} placeholder="https://instagram.com/nobeliqtechnologies" />
+                                            <Input {...field('instagram')} placeholder="https://instagram.com/nobelcrafttech" />
                                             {errors.instagram && <p className="text-xs text-red-500">{errors.instagram}</p>}
                                         </div>
                                         <div className="space-y-1.5">
                                             <Label htmlFor="youtube_url">YouTube</Label>
-                                            <Input {...field('youtube_url')} placeholder="https://youtube.com/@nobeliqtechnologies" />
+                                            <Input {...field('youtube_url')} placeholder="https://youtube.com/@nobelcrafttech" />
                                             {errors.youtube_url && <p className="text-xs text-red-500">{errors.youtube_url}</p>}
                                         </div>
                                         <div className="space-y-1.5">
@@ -263,7 +263,7 @@ export default function SettingsIndex({ settings }: Props) {
                                     </div>
                                     <div className="space-y-1.5">
                                         <Label htmlFor="footer_copyright_text">Copyright Text</Label>
-                                        <Input {...field('footer_copyright_text')} placeholder="© {year} NobelIQ Technologies. All rights reserved." />
+                                        <Input {...field('footer_copyright_text')} placeholder="© {year} NobelCraft Technologies. All rights reserved." />
                                         <p className="text-xs text-[#0F172A]/40">Use <code className="bg-gray-100 px-1 rounded">{'{year}'}</code> as a placeholder — it's replaced with the current year automatically.</p>
                                         {errors.footer_copyright_text && <p className="text-xs text-red-500">{errors.footer_copyright_text}</p>}
                                     </div>
@@ -294,7 +294,7 @@ export default function SettingsIndex({ settings }: Props) {
                                     <h3 className="text-sm font-semibold text-[#0F172A] pb-3 border-b border-gray-100">Contact & Communication</h3>
                                     <div className="space-y-1.5">
                                         <Label htmlFor="admin_notification_email">Admin Notification Email</Label>
-                                        <Input type="email" {...field('admin_notification_email')} placeholder="admin@misanaly.in" />
+                                        <Input type="email" {...field('admin_notification_email')} placeholder="admin@nobelcraft.in" />
                                         <p className="text-xs text-[#0F172A]/40">Where new lead and waitlist notifications are sent. Leave blank to use the server default.</p>
                                         {errors.admin_notification_email && <p className="text-xs text-red-500">{errors.admin_notification_email}</p>}
                                     </div>
@@ -311,12 +311,12 @@ export default function SettingsIndex({ settings }: Props) {
                                     <h3 className="text-sm font-semibold text-[#0F172A] pb-3 border-b border-gray-100">SEO & Tracking</h3>
                                     <div className="space-y-1.5">
                                         <Label htmlFor="default_meta_description">Default Meta Description</Label>
-                                        <Textarea {...field('default_meta_description')} placeholder="NobelIQ Technologies — data-driven insights to grow your business." rows={3} />
+                                        <Textarea {...field('default_meta_description')} placeholder="NobelCraft Technologies — data-driven insights to grow your business." rows={3} />
                                         {errors.default_meta_description && <p className="text-xs text-red-500">{errors.default_meta_description}</p>}
                                     </div>
                                     <div className="space-y-1.5">
                                         <Label htmlFor="og_image_url">OG Image URL</Label>
-                                        <Input {...field('og_image_url')} placeholder="https://nobeliqtechnologies.com/og-image.png" />
+                                        <Input {...field('og_image_url')} placeholder="https://nobelcraft.in/og-image.png" />
                                         {errors.og_image_url && <p className="text-xs text-red-500">{errors.og_image_url}</p>}
                                     </div>
                                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -345,7 +345,7 @@ export default function SettingsIndex({ settings }: Props) {
                                             type="checkbox"
                                             checked={data.maintenance_mode === '1'}
                                             onChange={(e) => setData('maintenance_mode', e.target.checked ? '1' : '0')}
-                                            className="mt-0.5 rounded border-gray-300 text-[#2563EB] focus:ring-[#2563EB]"
+                                            className="mt-0.5 rounded border-gray-300 text-[#0EA5E9] focus:ring-[#0EA5E9]"
                                         />
                                         <label htmlFor="maintenance_mode" className="text-sm">
                                             <span className="font-medium text-[#0F172A]">Enable Maintenance Mode</span>
@@ -362,7 +362,7 @@ export default function SettingsIndex({ settings }: Props) {
                             <Button
                                 type="submit"
                                 disabled={processing}
-                                className="bg-[#2563EB] hover:bg-[#1d4ed8] text-white px-8"
+                                className="bg-[#0EA5E9] hover:bg-[#1d4ed8] text-white px-8"
                             >
                                 {processing ? 'Saving…' : 'Save All Settings'}
                             </Button>

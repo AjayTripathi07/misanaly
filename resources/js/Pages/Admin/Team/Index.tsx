@@ -27,7 +27,7 @@ function initials(name: string): string {
 }
 
 const BG_COLORS = [
-    'bg-blue-500', 'bg-violet-500', 'bg-cyan-500',
+    'bg-sky-500', 'bg-violet-500', 'bg-cyan-500',
     'bg-emerald-500', 'bg-amber-500', 'bg-rose-500',
 ];
 
@@ -54,7 +54,7 @@ export default function TeamIndex({ members }: Props) {
                         </Button>
                     </a>
                     <Link href={route('admin.team.create')}>
-                        <Button size="sm" className="gap-2 bg-[#2563EB] hover:bg-[#1d4ed8] text-white">
+                        <Button size="sm" className="gap-2 bg-[#0EA5E9] hover:bg-[#1d4ed8] text-white">
                             <Plus className="h-4 w-4" />
                             Add Member
                         </Button>

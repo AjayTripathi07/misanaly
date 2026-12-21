@@ -15,7 +15,7 @@ interface CategoryWithCount extends BlogCategory {
 
 /* Shared accent palette — matches the rotation used on Home/Services/About */
 const CARD_COLORS = [
-    { grad: 'from-blue-500 to-blue-600', soft: 'bg-blue-50', hoverSoft: 'hover:bg-blue-50', text: 'text-[#2563EB]', border: 'border-blue-100' },
+    { grad: 'from-sky-500 to-sky-600', soft: 'bg-sky-50', hoverSoft: 'hover:bg-sky-50', text: 'text-[#0EA5E9]', border: 'border-sky-100' },
     { grad: 'from-teal-500 to-teal-600', soft: 'bg-teal-50', hoverSoft: 'hover:bg-teal-50', text: 'text-[#0D9488]', border: 'border-teal-100' },
     { grad: 'from-violet-500 to-violet-600', soft: 'bg-violet-50', hoverSoft: 'hover:bg-violet-50', text: 'text-[#7C3AED]', border: 'border-violet-100' },
     { grad: 'from-amber-500 to-amber-600', soft: 'bg-amber-50', hoverSoft: 'hover:bg-amber-50', text: 'text-[#D97706]', border: 'border-amber-100' },
@@ -74,7 +74,7 @@ function PostCard({ post, index, categoryColor }: { post: BlogPost; index: numbe
                 transition={{ type: 'spring', stiffness: 400, damping: 25 }}
                 className="h-full"
             >
-                <Card className="group h-full flex flex-col overflow-hidden border border-gray-100 hover:border-blue-200 transition-colors duration-300 rounded-2xl">
+                <Card className="group h-full flex flex-col overflow-hidden border border-gray-100 hover:border-sky-200 transition-colors duration-300 rounded-2xl">
                     {/* Cover image / placeholder */}
                     {post.cover_image ? (
                         <div className="h-48 overflow-hidden">
@@ -109,7 +109,7 @@ function PostCard({ post, index, categoryColor }: { post: BlogPost; index: numbe
                         )}
 
                         {/* Title */}
-                        <h2 className="font-bold text-[#0F172A] text-lg leading-snug mb-2 group-hover:text-[#2563EB] transition-colors line-clamp-2">
+                        <h2 className="font-bold text-[#0F172A] text-lg leading-snug mb-2 group-hover:text-[#0EA5E9] transition-colors line-clamp-2">
                             <Link href={`/blog/${post.slug}`}>{post.title}</Link>
                         </h2>
 
@@ -122,7 +122,7 @@ function PostCard({ post, index, categoryColor }: { post: BlogPost; index: numbe
                         <div className="flex items-center justify-between pt-4 border-t border-gray-100">
                             <div className="flex items-center gap-2 min-w-0">
                                 {/* Author avatar */}
-                                <div className="w-7 h-7 rounded-full bg-[#2563EB] flex items-center justify-center text-white text-xs font-bold flex-shrink-0">
+                                <div className="w-7 h-7 rounded-full bg-[#0EA5E9] flex items-center justify-center text-white text-xs font-bold flex-shrink-0">
                                     {post.author?.name?.charAt(0) ?? 'M'}
                                 </div>
                                 <div className="min-w-0">
@@ -138,7 +138,7 @@ function PostCard({ post, index, categoryColor }: { post: BlogPost; index: numbe
                                 <span className="text-xs text-[#0F172A]/40">{estimateReadTime(post.body)}</span>
                                 <Link
                                     href={`/blog/${post.slug}`}
-                                    className="text-xs font-semibold text-[#2563EB] hover:underline whitespace-nowrap"
+                                    className="text-xs font-semibold text-[#0EA5E9] hover:underline whitespace-nowrap"
                                 >
                                     Read More →
                                 </Link>
@@ -188,7 +188,7 @@ export default function BlogIndex({ posts, categories, activeCategory }: Props) 
                         transition={{ duration: 0.6 }}
                         className="text-center max-w-3xl mx-auto"
                     >
-                        <Badge className="bg-blue-50 text-[#2563EB] border border-blue-100 rounded-full px-4 py-1.5 text-sm font-medium mb-4 inline-flex items-center gap-1.5">
+                        <Badge className="bg-sky-50 text-[#0EA5E9] border border-sky-100 rounded-full px-4 py-1.5 text-sm font-medium mb-4 inline-flex items-center gap-1.5">
                             <BookOpen className="h-3.5 w-3.5" />
                             Knowledge Hub
                         </Badge>
@@ -211,8 +211,8 @@ export default function BlogIndex({ posts, categories, activeCategory }: Props) 
                             onClick={() => handleCategoryClick(undefined)}
                             className={`flex-shrink-0 px-4 py-1.5 rounded-full text-sm font-medium transition-all duration-200 ${
                                 !activeCategory || activeCategory === ''
-                                    ? 'bg-[#2563EB] text-white shadow-sm shadow-blue-200'
-                                    : 'bg-white border border-gray-200 text-[#0F172A]/70 hover:border-[#2563EB] hover:text-[#2563EB]'
+                                    ? 'bg-[#0EA5E9] text-white shadow-sm shadow-sky-200'
+                                    : 'bg-white border border-gray-200 text-[#0F172A]/70 hover:border-[#0EA5E9] hover:text-[#0EA5E9]'
                             }`}
                         >
                             All
@@ -225,8 +225,8 @@ export default function BlogIndex({ posts, categories, activeCategory }: Props) 
                                 onClick={() => handleCategoryClick(cat.slug)}
                                 className={`flex-shrink-0 px-4 py-1.5 rounded-full text-sm font-medium transition-all duration-200 ${
                                     activeCategory === cat.slug
-                                        ? 'bg-[#2563EB] text-white shadow-sm shadow-blue-200'
-                                        : 'bg-white border border-gray-200 text-[#0F172A]/70 hover:border-[#2563EB] hover:text-[#2563EB]'
+                                        ? 'bg-[#0EA5E9] text-white shadow-sm shadow-sky-200'
+                                        : 'bg-white border border-gray-200 text-[#0F172A]/70 hover:border-[#0EA5E9] hover:text-[#0EA5E9]'
                                 }`}
                             >
                                 {cat.name}
@@ -292,8 +292,8 @@ export default function BlogIndex({ posts, categories, activeCategory }: Props) 
                                         href={link.url}
                                         className={`inline-flex items-center justify-center w-9 h-9 rounded-lg text-sm font-medium transition-colors ${
                                             link.active
-                                                ? 'bg-[#2563EB] text-white shadow-sm'
-                                                : 'bg-white border border-gray-200 text-[#0F172A]/70 hover:border-[#2563EB] hover:text-[#2563EB]'
+                                                ? 'bg-[#0EA5E9] text-white shadow-sm'
+                                                : 'bg-white border border-gray-200 text-[#0F172A]/70 hover:border-[#0EA5E9] hover:text-[#0EA5E9]'
                                         }`}
                                     >
                                         {isPrev ? <ChevronLeft className="h-4 w-4" /> : isNext ? <ChevronRight className="h-4 w-4" /> : rawLabel}

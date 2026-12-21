@@ -3,7 +3,7 @@
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>We'll be back soon — {{ config('app.name', 'NobelIQ Technologies') }}</title>
+        <title>We'll be back soon — {{ config('app.name', 'NobelCraft Technologies') }}</title>
         <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
         <style>
             * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -22,7 +22,7 @@
             .icon {
                 width: 64px; height: 64px; margin: 0 auto 24px;
                 border-radius: 16px;
-                background: linear-gradient(135deg, #2563EB, #6D28D9);
+                background: linear-gradient(135deg, #0EA5E9, #6D28D9);
                 display: flex; align-items: center; justify-content: center;
             }
             h1 { font-size: 28px; font-weight: 800; margin-bottom: 12px; }

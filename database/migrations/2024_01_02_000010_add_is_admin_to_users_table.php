@@ -13,7 +13,7 @@ return new class extends Migration {
         });
 
         DB::table('users')
-            ->where('email', 'admin@misanaly.in')
+            ->where('email', 'admin@nobelcraft.in')
             ->update(['is_admin' => true]);
     }
 

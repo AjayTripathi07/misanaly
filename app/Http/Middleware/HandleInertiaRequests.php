@@ -52,7 +52,7 @@ class HandleInertiaRequests extends Middleware
                 'youtube_url'            => $settings->get('youtube_url', ''),
                 'whatsapp_number'        => $settings->get('whatsapp_number', ''),
                 'footer_description'     => $settings->get('footer_description', ''),
-                'footer_copyright_text'  => $settings->get('footer_copyright_text', '© {year} NobelIQ Technologies. All rights reserved.'),
+                'footer_copyright_text'  => $settings->get('footer_copyright_text', '© {year} NobelCraft Technologies. All rights reserved.'),
                 'email'                  => $settings->get('email', ''),
                 'phone'                  => $settings->get('phone', ''),
                 'address'                => $settings->get('address', ''),

@@ -77,7 +77,7 @@ export default function Create() {
             <Head title="Add New Product" />
 
             <div className="mb-6">
-                <Link href="/admin/products" className="inline-flex items-center text-sm text-[#0F172A]/60 hover:text-[#2563EB] mb-3">
+                <Link href="/admin/products" className="inline-flex items-center text-sm text-[#0F172A]/60 hover:text-[#0EA5E9] mb-3">
                     <ArrowLeft className="h-4 w-4 mr-1" />
                     Back to Products
                 </Link>
@@ -349,7 +349,7 @@ export default function Create() {
                         <div className="bg-white border rounded-xl p-5">
                             <Button
                                 type="submit"
-                                className="w-full bg-[#2563EB] hover:bg-[#1d4ed8] text-white"
+                                className="w-full bg-[#0EA5E9] hover:bg-[#1d4ed8] text-white"
                                 disabled={processing}
                             >
                                 {processing ? 'Saving...' : 'Save Product'}

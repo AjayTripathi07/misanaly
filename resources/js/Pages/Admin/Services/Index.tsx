@@ -47,7 +47,7 @@ export default function Index({ services }: Props) {
                         </Button>
                     </a>
                     <Link href="/admin/services/create">
-                        <Button size="sm" className="bg-[#2563EB] text-white hover:bg-[#1D4ED8] flex items-center gap-1">
+                        <Button size="sm" className="bg-[#0EA5E9] text-white hover:bg-[#0284C7] flex items-center gap-1">
                             <Plus className="h-4 w-4" />
                             Add Service
                         </Button>
@@ -85,7 +85,7 @@ export default function Index({ services }: Props) {
                                             </td>
                                             <td className="px-4 py-3">
                                                 <div className="flex items-center gap-3">
-                                                    <div className="w-8 h-8 rounded-lg bg-blue-50 flex items-center justify-center text-xs text-[#2563EB] font-bold shrink-0">
+                                                    <div className="w-8 h-8 rounded-lg bg-sky-50 flex items-center justify-center text-xs text-[#0EA5E9] font-bold shrink-0">
                                                         {service.icon.slice(0, 2)}
                                                     </div>
                                                     <p className="font-medium text-[#0F172A]">{service.name}</p>
@@ -94,7 +94,7 @@ export default function Index({ services }: Props) {
                                             <td className="px-4 py-3 text-xs text-[#0F172A]/50 max-w-xs truncate">
                                                 {service.tagline}
                                             </td>
-                                            <td className="px-4 py-3 text-xs text-[#2563EB] font-medium">
+                                            <td className="px-4 py-3 text-xs text-[#0EA5E9] font-medium">
                                                 {service.starting_price ?? '—'}
                                             </td>
                                             <td className="px-4 py-3">

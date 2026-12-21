@@ -10,12 +10,12 @@ class SiteSettingsSeeder extends Seeder
     {
         $settings = [
             // Company Info
-            'site_name'                => 'NobelIQ Technologies',
-            'tagline'                  => 'Innovative IT Solutions & Products',
-            'email'                    => 'info@nobeliq.in',
+            'site_name'                => 'NobelCraft Technologies',
+            'tagline'                  => 'Engineering Automation. Crafting Precision.',
+            'email'                    => 'info@nobelcraft.in',
             'phone'                    => '+91-7697827926',
             'address'                  => 'In front of Omkar Hotel, Gaushala Chowk, Satna, Madhya Pradesh 485001',
-            'description'              => 'NobelIQ Technologies delivers end-to-end IT services and software products designed to transform businesses through technology.',
+            'description'              => 'NobelCraft Technologies delivers end-to-end IT services and software products designed to transform businesses through technology.',
             // Business Registration
             'gst_number'               => '',
             'cin_number'               => '',
@@ -29,7 +29,7 @@ class SiteSettingsSeeder extends Seeder
             'whatsapp_number'          => '',
             // Footer Content
             'footer_description'       => 'Innovative IT solutions and software products designed to transform businesses through technology.',
-            'footer_copyright_text'    => '© {year} NobelIQ Technologies. All rights reserved.',
+            'footer_copyright_text'    => '© {year} NobelCraft Technologies. All rights reserved.',
             // Homepage Stats
             'stat_1_number'            => '10+',
             'stat_1_label'             => 'CA Firms',

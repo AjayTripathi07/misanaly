@@ -77,7 +77,7 @@ export default function TestimonialsIndex({ testimonials }: Props) {
                         </Button>
                     </a>
                     <Link href={route('admin.testimonials.create')}>
-                        <Button size="sm" className="gap-2 bg-[#2563EB] hover:bg-[#1d4ed8] text-white">
+                        <Button size="sm" className="gap-2 bg-[#0EA5E9] hover:bg-[#1d4ed8] text-white">
                             <Plus className="h-4 w-4" />
                             Add Testimonial
                         </Button>

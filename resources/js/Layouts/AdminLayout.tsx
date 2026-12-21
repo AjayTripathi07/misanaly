@@ -39,7 +39,7 @@ interface SectionColor {
 }
 
 const SECTION_COLORS: Record<string, SectionColor> = {
-    OVERVIEW: { dot: 'bg-blue-400', active: 'text-white', activeBg: 'bg-[#2563EB]', icon: 'text-white', border: 'border-l-[#2563EB]' },
+    OVERVIEW: { dot: 'bg-sky-400', active: 'text-white', activeBg: 'bg-[#0EA5E9]', icon: 'text-white', border: 'border-l-[#0EA5E9]' },
     CONTENT: { dot: 'bg-emerald-400', active: 'text-white', activeBg: 'bg-emerald-600', icon: 'text-white', border: 'border-l-emerald-500' },
     LEADS: { dot: 'bg-amber-400', active: 'text-white', activeBg: 'bg-amber-600', icon: 'text-white', border: 'border-l-amber-500' },
     SETTINGS: { dot: 'bg-violet-400', active: 'text-white', activeBg: 'bg-violet-600', icon: 'text-white', border: 'border-l-violet-500' },
@@ -146,7 +146,7 @@ function SidebarContent({ onLinkClick }: { onLinkClick?: () => void }) {
         <div className="flex flex-col h-full">
             {/* Logo */}
             <div className="flex items-center gap-2.5 px-4 py-5 border-b border-white/8">
-                <img src="/images/branding/Icon.png" alt="NobelIQ" className="w-20 h-20 object-contain flex-shrink-0" />
+                <img src="/images/branding/Icon.png" alt="NobelCraft" className="w-20 h-20 object-contain flex-shrink-0" />
                 <div>
                     <BrandName short variant="onDark" className="text-white font-bold text-sm leading-none block" />
                     <p className="text-slate-500 text-xs mt-0.5">Admin Panel</p>
@@ -273,7 +273,7 @@ export default function AdminLayout({ children, title = 'Admin' }: AdminLayoutPr
                         </Link>
 
                         <div className="flex items-center gap-2 pl-2 border-l border-gray-200">
-                            <div className="w-7 h-7 rounded-full bg-[#2563EB] flex items-center justify-center text-white text-xs font-bold">
+                            <div className="w-7 h-7 rounded-full bg-[#0EA5E9] flex items-center justify-center text-white text-xs font-bold">
                                 {user?.name?.charAt(0) ?? 'A'}
                             </div>
                             <span className="hidden sm:block text-sm font-medium text-[#0F172A] max-w-[120px] truncate">

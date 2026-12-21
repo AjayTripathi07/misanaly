@@ -167,7 +167,7 @@ export default function Edit({ product }: Props) {
             <Head title={`Edit Product: ${product.name}`} />
 
             <div className="mb-6">
-                <Link href="/admin/products" className="inline-flex items-center text-sm text-[#0F172A]/60 hover:text-[#2563EB] mb-3">
+                <Link href="/admin/products" className="inline-flex items-center text-sm text-[#0F172A]/60 hover:text-[#0EA5E9] mb-3">
                     <ArrowLeft className="h-4 w-4 mr-1" />
                     Back to Products
                 </Link>
@@ -446,9 +446,9 @@ export default function Edit({ product }: Props) {
                                         accept="image/*"
                                         onChange={handleFileUpload}
                                         disabled={uploading}
-                                        className="mt-1 block w-full text-sm text-gray-500 file:mr-3 file:py-1 file:px-3 file:rounded file:border-0 file:text-xs file:font-medium file:bg-blue-50 file:text-[#2563EB] hover:file:bg-blue-100 cursor-pointer"
+                                        className="mt-1 block w-full text-sm text-gray-500 file:mr-3 file:py-1 file:px-3 file:rounded file:border-0 file:text-xs file:font-medium file:bg-sky-50 file:text-[#0EA5E9] hover:file:bg-sky-100 cursor-pointer"
                                     />
-                                    {uploading && <p className="text-xs text-blue-500 mt-1">Uploading…</p>}
+                                    {uploading && <p className="text-xs text-sky-500 mt-1">Uploading…</p>}
                                 </div>
 
                                 {/* OR external URL */}
@@ -482,7 +482,7 @@ export default function Edit({ product }: Props) {
                                     onClick={handleAddScreenshot}
                                     size="sm"
                                     variant="outline"
-                                    className="border-[#2563EB] text-[#2563EB] hover:bg-blue-50"
+                                    className="border-[#0EA5E9] text-[#0EA5E9] hover:bg-sky-50"
                                 >
                                     <Plus className="h-3.5 w-3.5 mr-1.5" />
                                     Add Screenshot
@@ -531,7 +531,7 @@ export default function Edit({ product }: Props) {
                         <div className="bg-white border rounded-xl p-5">
                             <Button
                                 type="submit"
-                                className="w-full bg-[#2563EB] hover:bg-[#1d4ed8] text-white"
+                                className="w-full bg-[#0EA5E9] hover:bg-[#1d4ed8] text-white"
                                 disabled={processing}
                             >
                                 {processing ? 'Updating...' : 'Update Product'}

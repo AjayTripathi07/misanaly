@@ -40,7 +40,7 @@ interface Props {
 const STATUS_STYLES: Record<string, string> = {
     pending:   'bg-amber-100 text-amber-700 border border-amber-200',
     approved:  'bg-green-100 text-green-700 border border-green-200',
-    contacted: 'bg-blue-100 text-blue-700 border border-blue-200',
+    contacted: 'bg-sky-100 text-sky-700 border border-sky-200',
 };
 
 function formatDate(d: string) {
@@ -136,7 +136,7 @@ export default function WaitlistIndex({ entries, stats, filters }: Props) {
                 </Card>
                 <Card className="bg-white border border-gray-100 shadow-sm">
                     <CardContent className="p-4 flex items-center gap-3">
-                        <div className="w-9 h-9 rounded-xl bg-blue-100 text-blue-600 flex items-center justify-center flex-shrink-0">
+                        <div className="w-9 h-9 rounded-xl bg-sky-100 text-sky-600 flex items-center justify-center flex-shrink-0">
                             <CheckCircle2 className="h-4 w-4" />
                         </div>
                         <div>
@@ -247,7 +247,7 @@ export default function WaitlistIndex({ entries, stats, filters }: Props) {
                                 );
                                 return (
                                     <Button key={i} variant={link.active ? 'default' : 'outline'} size="sm"
-                                        className={`h-7 min-w-[28px] px-2 text-xs ${link.active ? 'bg-[#2563EB]' : ''}`}
+                                        className={`h-7 min-w-[28px] px-2 text-xs ${link.active ? 'bg-[#0EA5E9]' : ''}`}
                                         disabled={!link.url}
                                         onClick={() => link.url && router.get(link.url, {}, { preserveState: true })}>
                                         {link.label}

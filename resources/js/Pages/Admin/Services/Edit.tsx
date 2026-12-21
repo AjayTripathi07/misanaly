@@ -423,7 +423,7 @@ export default function Edit({ service }: Props) {
                         <div className="bg-white border border-gray-100 rounded-xl p-5">
                             <Button
                                 type="submit"
-                                className="w-full bg-[#2563EB] text-white hover:bg-[#1D4ED8]"
+                                className="w-full bg-[#0EA5E9] text-white hover:bg-[#0284C7]"
                                 disabled={processing}
                                 onClick={handleSubmit}
                             >

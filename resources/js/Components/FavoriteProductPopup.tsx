@@ -20,8 +20,8 @@ export default function FavoriteProductPopup({ product, open, onOpenChange }: Fa
         <Dialog open={open} onOpenChange={onOpenChange}>
             <DialogContent className="text-white text-center">
                 {/* Background glow blobs — matches Products/Show.tsx hero, visible through the blurred backdrop */}
-                <div className="fixed top-1/3 left-1/4 w-[500px] h-[500px] bg-blue-600/20 rounded-full blur-3xl pointer-events-none" />
-                <div className="fixed bottom-1/4 right-1/4 w-[400px] h-[400px] bg-indigo-600/15 rounded-full blur-3xl pointer-events-none" />
+                <div className="fixed top-1/3 left-1/4 w-[500px] h-[500px] bg-sky-600/20 rounded-full blur-3xl pointer-events-none" />
+                <div className="fixed bottom-1/4 right-1/4 w-[400px] h-[400px] bg-sky-600/15 rounded-full blur-3xl pointer-events-none" />
 
                 {/* Glass card */}
                 <div className="relative w-full max-w-lg mx-auto bg-white/10 backdrop-blur-2xl border border-white/20 rounded-3xl shadow-2xl px-8 py-10 sm:px-12 sm:py-12">
@@ -31,7 +31,7 @@ export default function FavoriteProductPopup({ product, open, onOpenChange }: Fa
                     </span>
 
                     <DialogTitle className="font-heading text-4xl sm:text-5xl font-extrabold tracking-tight leading-tight mb-4">
-                        Meet <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-400">{product.name}</span>
+                        Meet <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 to-cyan-400">{product.name}</span>
                     </DialogTitle>
 
                     <DialogDescription className="text-gray-200 text-lg leading-relaxed mb-8">

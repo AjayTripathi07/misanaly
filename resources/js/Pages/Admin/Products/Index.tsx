@@ -51,7 +51,7 @@ export default function Index({ products }: Props) {
                         </Button>
                     </a>
                     <Link href="/admin/products/create">
-                        <Button size="sm" className="bg-[#2563EB] hover:bg-[#1d4ed8] text-white">
+                        <Button size="sm" className="bg-[#0EA5E9] hover:bg-[#1d4ed8] text-white">
                             <Plus className="h-4 w-4 mr-1" />
                             + Add Product
                         </Button>

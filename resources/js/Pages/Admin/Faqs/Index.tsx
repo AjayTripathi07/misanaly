@@ -60,7 +60,7 @@ export default function FaqsIndex({ faqs, filters }: Props) {
                         </Button>
                     </a>
                     <Link href={route('admin.faqs.create')}>
-                        <Button size="sm" className="gap-2 bg-[#2563EB] hover:bg-[#1d4ed8] text-white">
+                        <Button size="sm" className="gap-2 bg-[#0EA5E9] hover:bg-[#1d4ed8] text-white">
                             <Plus className="h-4 w-4" />
                             Add FAQ
                         </Button>
@@ -73,7 +73,7 @@ export default function FaqsIndex({ faqs, filters }: Props) {
                 <select
                     value={currentCategory}
                     onChange={(e) => handleCategoryFilter(e.target.value)}
-                    className="px-3 py-2 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white"
+                    className="px-3 py-2 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-sky-500 bg-white"
                 >
                     <option value="">All Categories</option>
                     <option value="general">General</option>

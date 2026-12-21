@@ -91,7 +91,7 @@ function StarRating({ rating, size = 'h-4 w-4' }: { rating: number; size?: strin
 
 /* ─── testimonial card ─── */
 const TESTIMONIAL_ACCENTS = [
-    { bar: 'bg-[#2563EB]', ring: 'ring-blue-200', avatarBg: 'bg-gradient-to-br from-blue-500 to-indigo-600' },
+    { bar: 'bg-[#0EA5E9]', ring: 'ring-sky-200', avatarBg: 'bg-gradient-to-br from-sky-500 to-sky-600' },
     { bar: 'bg-emerald-500', ring: 'ring-emerald-200', avatarBg: 'bg-gradient-to-br from-emerald-500 to-teal-600' },
     { bar: 'bg-violet-500', ring: 'ring-violet-200', avatarBg: 'bg-gradient-to-br from-violet-500 to-purple-600' },
     { bar: 'bg-amber-500', ring: 'ring-amber-200', avatarBg: 'bg-gradient-to-br from-amber-500 to-orange-600' },
@@ -233,7 +233,7 @@ export default function Home({ services, hasMoreServices, featuredProduct, testi
     const ctaInView = useInView(ctaRef, { once: true, margin: '-100px' });
 
     const SERVICE_COLORS = [
-        { bg: 'bg-blue-500/10', icon: 'text-[#2563EB]', border: 'border-blue-500/20' },
+        { bg: 'bg-sky-500/10', icon: 'text-[#0EA5E9]', border: 'border-sky-500/20' },
         { bg: 'bg-emerald-500/10', icon: 'text-[#10B981]', border: 'border-emerald-500/20' },
         { bg: 'bg-violet-500/10', icon: 'text-[#6366F1]', border: 'border-violet-500/20' },
         { bg: 'bg-amber-500/10', icon: 'text-[#F59E0B]', border: 'border-amber-500/20' },
@@ -243,19 +243,19 @@ export default function Home({ services, hasMoreServices, featuredProduct, testi
         <PublicLayout>
             <SeoHead
                 title="Statement2Books - AI Bank Statement to Tally Converter"
-                description="Statement2Books converts bank statements from SBI, HDFC, ICICI & 100+ banks into Tally entries in seconds — AI-powered, 100% offline. Built by NobelIQ Technologies for CA firms and businesses across India."
-                keywords="Statement2Books, bank statement to Tally, AI bank statement converter, CA firm software, Tally automation, IT services India, custom software development, NobelIQ Technologies"
+                description="Statement2Books converts bank statements from SBI, HDFC, ICICI & 100+ banks into Tally entries in seconds — AI-powered, 100% offline. Built by NobelCraft Technologies for CA firms and businesses across India."
+                keywords="Statement2Books, bank statement to Tally, AI bank statement converter, CA firm software, Tally automation, IT services India, custom software development, NobelCraft Technologies"
             />
             <Head>
                 <script type="application/ld+json">{JSON.stringify({
                     '@context': 'https://schema.org',
                     '@type': 'Organization',
-                    name: 'NobelIQ Technologies',
-                    url: 'https://misanaly.in',
+                    name: 'NobelCraft Technologies',
+                    url: 'https://nobelcraft.in',
                     description: 'IT Services and Software Products company based in India',
                     contactPoint: {
                         '@type': 'ContactPoint',
-                        email: 'info@nobeliq.in',
+                        email: 'info@nobelcraft.in',
                         telephone: '+91-7697827926',
                         contactType: 'customer service',
                     },
@@ -276,8 +276,8 @@ export default function Home({ services, hasMoreServices, featuredProduct, testi
                     }}
                 />
                 {/* Background glow blobs — matches Products/Show.tsx hero */}
-                <div className="absolute top-1/3 left-1/4 w-[500px] h-[500px] bg-blue-600/10 rounded-full blur-3xl pointer-events-none" />
-                <div className="absolute bottom-1/4 right-1/4 w-[400px] h-[400px] bg-indigo-600/8 rounded-full blur-3xl pointer-events-none" />
+                <div className="absolute top-1/3 left-1/4 w-[500px] h-[500px] bg-sky-600/10 rounded-full blur-3xl pointer-events-none" />
+                <div className="absolute bottom-1/4 right-1/4 w-[400px] h-[400px] bg-sky-600/8 rounded-full blur-3xl pointer-events-none" />
 
                 <div className="relative w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
                     <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
@@ -290,7 +290,7 @@ export default function Home({ services, hasMoreServices, featuredProduct, testi
                                 animate={{ opacity: 1, y: 0 }}
                                 transition={{ delay: 0.1, duration: dur ?? 0.5 }}
                             >
-                                <Badge className="mb-6 bg-blue-500/20 border border-blue-500/40 text-blue-300 hover:bg-blue-500/30 rounded-full px-4 py-1.5 text-xs font-semibold uppercase tracking-wider">
+                                <Badge className="mb-6 bg-sky-500/20 border border-sky-500/40 text-sky-300 hover:bg-sky-500/30 rounded-full px-4 py-1.5 text-xs font-semibold uppercase tracking-wider">
                                     🤖 100% Offline · Tally Ready
                                 </Badge>
                             </motion.div>
@@ -302,7 +302,7 @@ export default function Home({ services, hasMoreServices, featuredProduct, testi
                                 animate={{ opacity: 1, y: 0 }}
                                 transition={{ delay: 0.2, duration: dur ?? 0.6 }}
                             >
-                                Meet <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-400">Statement2Books</span>
+                                Meet <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 to-cyan-400">Statement2Books</span>
                             </motion.h1>
 
                             {/* Subheadline */}
@@ -366,7 +366,7 @@ export default function Home({ services, hasMoreServices, featuredProduct, testi
                                     {['SK', 'PR', 'AM', 'VT', 'NJ'].map((initials, i) => (
                                         <div
                                             key={i}
-                                            className={`w-8 h-8 rounded-full border-2 border-[#0F172A] flex items-center justify-center text-xs font-bold text-white ${['bg-blue-500', 'bg-emerald-500', 'bg-violet-500', 'bg-orange-500', 'bg-pink-500'][i]}`}
+                                            className={`w-8 h-8 rounded-full border-2 border-[#0F172A] flex items-center justify-center text-xs font-bold text-white ${['bg-sky-500', 'bg-emerald-500', 'bg-violet-500', 'bg-orange-500', 'bg-pink-500'][i]}`}
                                         >
                                             {initials}
                                         </div>
@@ -422,10 +422,10 @@ export default function Home({ services, hasMoreServices, featuredProduct, testi
             {/* ═══════════════════════════════════════════════
                 SECTION 2 — STATS BAR
             ═══════════════════════════════════════════════ */}
-            <section ref={statsBarRef} className="py-12 bg-[#0F172A] border-t-[3px] border-blue-400/30">
+            <section ref={statsBarRef} className="py-12 bg-[#0F172A] border-t-[3px] border-sky-400/30">
                 <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="text-center mb-6">
-                        <span className="inline-flex items-center gap-1.5 bg-blue-500/15 border border-blue-500/25 text-blue-300 text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">
+                        <span className="inline-flex items-center gap-1.5 bg-sky-500/15 border border-sky-500/25 text-sky-300 text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">
                             Our Impact
                         </span>
                     </div>
@@ -461,7 +461,7 @@ export default function Home({ services, hasMoreServices, featuredProduct, testi
                 >
                     {[...TRUSTED_BANKS, ...TRUSTED_BANKS].map((name, i) => (
                         <span key={i} className="flex items-center gap-2 mx-8 text-sm font-semibold text-[#0F172A]/40 whitespace-nowrap uppercase tracking-wider">
-                            <span className="w-1.5 h-1.5 rounded-full bg-[#2563EB]/40 flex-shrink-0" />
+                            <span className="w-1.5 h-1.5 rounded-full bg-[#0EA5E9]/40 flex-shrink-0" />
                             {name}
                         </span>
                     ))}
@@ -469,11 +469,11 @@ export default function Home({ services, hasMoreServices, featuredProduct, testi
             </div>
 
             {/* ═══════════════════════════════════════════════
-                SECTION — COMPANY INTRO: NOBELIQ TECHNOLOGIES
+                SECTION — COMPANY INTRO: NOBELCRAFT TECHNOLOGIES
             ═══════════════════════════════════════════════ */}
-            <section className="relative py-20 sm:py-24 bg-gradient-to-br from-[#0F172A] via-[#1E3A8A] to-[#0F172A] text-white overflow-hidden border-t-[3px] border-blue-400/30">
-                <div className="absolute top-10 left-10 w-72 h-72 bg-blue-600/10 rounded-full blur-3xl pointer-events-none" />
-                <div className="absolute bottom-10 right-10 w-72 h-72 bg-indigo-500/10 rounded-full blur-3xl pointer-events-none" />
+            <section className="relative py-20 sm:py-24 bg-gradient-to-br from-[#0F172A] via-[#0B2A4D] to-[#0F172A] text-white overflow-hidden border-t-[3px] border-sky-400/30">
+                <div className="absolute top-10 left-10 w-72 h-72 bg-sky-600/10 rounded-full blur-3xl pointer-events-none" />
+                <div className="absolute bottom-10 right-10 w-72 h-72 bg-sky-500/10 rounded-full blur-3xl pointer-events-none" />
 
                 <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
                     <motion.div
@@ -482,7 +482,7 @@ export default function Home({ services, hasMoreServices, featuredProduct, testi
                         viewport={{ once: true, margin: '-100px' }}
                         transition={{ duration: dur ?? 0.5 }}
                     >
-                        <Badge className="mb-6 bg-blue-500/20 border border-blue-500/40 text-blue-300 hover:bg-blue-500/30 rounded-full px-4 py-1.5 text-xs font-semibold uppercase tracking-wider">
+                        <Badge className="mb-6 bg-sky-500/20 border border-sky-500/40 text-sky-300 hover:bg-sky-500/30 rounded-full px-4 py-1.5 text-xs font-semibold uppercase tracking-wider">
                             🏢 The Company Behind Statement2Books
                         </Badge>
                     </motion.div>
@@ -494,14 +494,14 @@ export default function Home({ services, hasMoreServices, featuredProduct, testi
                         viewport={{ once: true, margin: '-100px' }}
                         transition={{ duration: dur ?? 0.6, delay: 0.1 }}
                     >
-                        <img src="/images/branding/Icon-navbar.png" alt="NobelIQ Technologies" className="w-16 h-16 sm:w-20 sm:h-20 lg:w-24 lg:h-24 object-contain" />
+                        <img src="/images/branding/Icon-navbar.png" alt="NobelCraft Technologies" className="w-16 h-16 sm:w-20 sm:h-20 lg:w-24 lg:h-24 object-contain" />
                         <h2 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight">
                             <BrandName variant="onDark" />
                         </h2>
                     </motion.div>
 
                     <motion.div
-                        className="w-16 h-1 bg-gradient-to-r from-blue-400 to-cyan-400 rounded-full mx-auto mb-4"
+                        className="w-16 h-1 bg-gradient-to-r from-sky-400 to-cyan-400 rounded-full mx-auto mb-4"
                         initial={{ opacity: 0, scaleX: 0 }}
                         whileInView={{ opacity: 1, scaleX: 1 }}
                         viewport={{ once: true, margin: '-100px' }}
@@ -509,13 +509,13 @@ export default function Home({ services, hasMoreServices, featuredProduct, testi
                     />
 
                     <motion.p
-                        className="text-blue-200/80 text-xs sm:text-sm font-semibold uppercase tracking-widest mb-6"
+                        className="text-sky-200/80 text-xs sm:text-sm font-semibold uppercase tracking-widest mb-6"
                         initial={{ opacity: 0 }}
                         whileInView={{ opacity: 1 }}
                         viewport={{ once: true, margin: '-100px' }}
                         transition={{ duration: dur ?? 0.5, delay: 0.25 }}
                     >
-                        IT Services &amp; Software Products
+                        Engineering Automation. Crafting Precision.
                     </motion.p>
 
                     <motion.p
@@ -565,7 +565,7 @@ export default function Home({ services, hasMoreServices, featuredProduct, testi
                         transition={{ duration: dur ?? 0.5, delay: 0.4 }}
                     >
                         <Link href="/services">
-                            <Button size="lg" className="bg-[#2563EB] hover:bg-[#1D4ED8] rounded-full px-8 font-semibold shadow-lg shadow-blue-900/50 text-white">
+                            <Button size="lg" className="bg-[#0EA5E9] hover:bg-[#0284C7] rounded-full px-8 font-semibold shadow-lg shadow-sky-900/50 text-white">
                                 Explore Services <ArrowRight className="ml-2 h-4 w-4" />
                             </Button>
                         </Link>
@@ -600,7 +600,7 @@ export default function Home({ services, hasMoreServices, featuredProduct, testi
                         <h2 className="font-heading relative inline-block text-2xl sm:text-3xl font-bold text-[#0F172A]">
                             What We Do
                             <motion.span
-                                className="absolute -bottom-1 left-0 h-1 bg-[#2563EB] rounded-full"
+                                className="absolute -bottom-1 left-0 h-1 bg-[#0EA5E9] rounded-full"
                                 initial={{ width: 0 }}
                                 animate={servicesInView ? { width: '100%' } : {}}
                                 transition={{ duration: dur ?? 0.8, delay: 0.3 }}
@@ -638,7 +638,7 @@ export default function Home({ services, hasMoreServices, featuredProduct, testi
                                         </div>
                                         <h3 className="font-semibold text-[#0F172A] text-sm leading-snug">{service.name}</h3>
                                         <p className="text-[#0F172A]/50 text-xs mt-1 truncate">{service.tagline}</p>
-                                        <div className="mt-2 flex items-center gap-1 text-[#2563EB] text-xs font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-150">
+                                        <div className="mt-2 flex items-center gap-1 text-[#0EA5E9] text-xs font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-150">
                                             Learn More <ChevronRight className="h-3 w-3" />
                                         </div>
                                     </motion.div>
@@ -657,7 +657,7 @@ export default function Home({ services, hasMoreServices, featuredProduct, testi
                             transition={{ duration: dur ?? 0.5, delay: 0.5 }}
                         >
                             <Link href="/services">
-                                <Button variant="outline" className="border-[#2563EB] text-[#2563EB] hover:bg-blue-50 rounded-full px-8">
+                                <Button variant="outline" className="border-[#0EA5E9] text-[#0EA5E9] hover:bg-sky-50 rounded-full px-8">
                                     View All Services <ArrowRight className="ml-2 h-4 w-4" />
                                 </Button>
                             </Link>
@@ -671,10 +671,10 @@ export default function Home({ services, hasMoreServices, featuredProduct, testi
             ═══════════════════════════════════════════════ */}
             <div className="bg-[#0F172A] py-4 overflow-hidden border-y border-white/5 group">
                 <div className="flex animate-scroll-left group-hover:[animation-play-state:paused]" style={{ width: 'max-content' }}>
-                    {[...['Laravel', 'React', 'AI / ML', 'Statement2Books', 'Tally Integration', 'NobelIQ Technologies', 'Mobile Apps', 'Cloud Solutions', 'Custom Software', 'REST APIs', 'UI / UX Design'], ...['Laravel', 'React', 'AI / ML', 'Statement2Books', 'Tally Integration', 'NobelIQ Technologies', 'Mobile Apps', 'Cloud Solutions', 'Custom Software', 'REST APIs', 'UI / UX Design']].map((item, i) => (
+                    {[...['Laravel', 'React', 'AI / ML', 'Statement2Books', 'Tally Integration', 'NobelCraft Technologies', 'Mobile Apps', 'Cloud Solutions', 'Custom Software', 'REST APIs', 'UI / UX Design'], ...['Laravel', 'React', 'AI / ML', 'Statement2Books', 'Tally Integration', 'NobelCraft Technologies', 'Mobile Apps', 'Cloud Solutions', 'Custom Software', 'REST APIs', 'UI / UX Design']].map((item, i) => (
                         <span key={i} className="flex items-center gap-3 mx-6 text-sm font-medium text-white/50 whitespace-nowrap">
-                            <span className="w-1.5 h-1.5 rounded-full bg-[#2563EB] flex-shrink-0" />
-                            {item === 'NobelIQ Technologies' ? <BrandName accent={false} className="text-inherit" /> : item}
+                            <span className="w-1.5 h-1.5 rounded-full bg-[#0EA5E9] flex-shrink-0" />
+                            {item === 'NobelCraft Technologies' ? <BrandName accent={false} className="text-inherit" /> : item}
                         </span>
                     ))}
                 </div>
@@ -696,7 +696,7 @@ export default function Home({ services, hasMoreServices, featuredProduct, testi
                             Why Us
                         </span>
                         <h2 className="font-heading text-3xl sm:text-4xl font-bold text-[#0F172A] mb-4">
-                            Why Choose NobelIQ Technologies?
+                            Why Choose NobelCraft Technologies?
                         </h2>
                         <p className="text-[#0F172A]/60 text-lg max-w-2xl mx-auto">
                             We combine technical excellence with deep business understanding to deliver results that matter.
@@ -744,7 +744,7 @@ export default function Home({ services, hasMoreServices, featuredProduct, testi
                                     {/* Connector to next node */}
                                     {!isLast && (
                                         <motion.div
-                                            className="h-0.5 flex-1 mt-10 bg-gradient-to-r from-[#2563EB] to-violet-500 origin-left"
+                                            className="h-0.5 flex-1 mt-10 bg-gradient-to-r from-[#0EA5E9] to-violet-500 origin-left"
                                             initial={{ scaleX: 0 }}
                                             animate={whyInView ? { scaleX: 1 } : {}}
                                             transition={{ duration: dur ?? 0.5, delay: i * 0.18 + 0.35 }}
@@ -759,7 +759,7 @@ export default function Home({ services, hasMoreServices, featuredProduct, testi
                     <div className="md:hidden relative">
                         {/* Connecting line */}
                         <motion.div
-                            className="absolute left-5 top-2 bottom-2 w-0.5 bg-gradient-to-b from-[#2563EB] to-violet-500 origin-top"
+                            className="absolute left-5 top-2 bottom-2 w-0.5 bg-gradient-to-b from-[#0EA5E9] to-violet-500 origin-top"
                             initial={{ scaleY: 0 }}
                             animate={whyInView ? { scaleY: 1 } : {}}
                             transition={{ duration: dur ?? 0.8 }}
@@ -843,7 +843,7 @@ export default function Home({ services, hasMoreServices, featuredProduct, testi
                     ) : (
                         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
                             {[
-                                { name: 'Ramesh Gupta', role: 'CA', company: 'Gupta & Co', quote: 'NobelIQ Technologies transformed the way we handle Tally entries. What used to take half a day now takes minutes.', rating: 5 },
+                                { name: 'Ramesh Gupta', role: 'CA', company: 'Gupta & Co', quote: 'NobelCraft Technologies transformed the way we handle Tally entries. What used to take half a day now takes minutes.', rating: 5 },
                                 { name: 'Priya Sharma', role: 'Finance Manager', company: 'Sharma Exports', quote: 'Excellent web application built on time. The team understood our requirements perfectly.', rating: 5 },
                                 { name: 'Anil Patel', role: 'Director', company: 'Patel Industries', quote: 'Outstanding support and a product that genuinely works. Highly recommend for any CA firm.', rating: 5 },
                             ].map((t, i) => (
@@ -858,7 +858,7 @@ export default function Home({ services, hasMoreServices, featuredProduct, testi
                 SECTION 6 — BLOG PREVIEW
             ═══════════════════════════════════════════════ */}
             {latestPosts.length > 0 && (
-                <section className="py-20 sm:py-24 bg-white border-t-[3px] border-blue-400/30" ref={blogRef}>
+                <section className="py-20 sm:py-24 bg-white border-t-[3px] border-sky-400/30" ref={blogRef}>
                     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                         {/* Title */}
                         <motion.div
@@ -868,7 +868,7 @@ export default function Home({ services, hasMoreServices, featuredProduct, testi
                             transition={{ duration: dur ?? 0.6 }}
                         >
                             <div>
-                                <span className="inline-flex items-center gap-1.5 bg-blue-50 text-[#2563EB] text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full mb-3">
+                                <span className="inline-flex items-center gap-1.5 bg-sky-50 text-[#0EA5E9] text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full mb-3">
                                     Insights
                                 </span>
                                 <h2 className="font-heading text-3xl sm:text-4xl font-bold text-[#0F172A] mb-2">
@@ -879,7 +879,7 @@ export default function Home({ services, hasMoreServices, featuredProduct, testi
                                 </p>
                             </div>
                             <Link href="/blog">
-                                <Button variant="outline" className="border-[#2563EB] text-[#2563EB] hover:bg-blue-50 rounded-full px-6 flex-shrink-0">
+                                <Button variant="outline" className="border-[#0EA5E9] text-[#0EA5E9] hover:bg-sky-50 rounded-full px-6 flex-shrink-0">
                                     View All Posts <ArrowRight className="ml-2 h-4 w-4" />
                                 </Button>
                             </Link>
@@ -910,7 +910,7 @@ export default function Home({ services, hasMoreServices, featuredProduct, testi
                                                 </div>
                                             )}
                                             <div className="p-6 flex flex-col flex-1">
-                                                <h3 className="font-bold text-[#0F172A] text-base mb-2 line-clamp-2 group-hover:text-[#2563EB] transition-colors">
+                                                <h3 className="font-bold text-[#0F172A] text-base mb-2 line-clamp-2 group-hover:text-[#0EA5E9] transition-colors">
                                                     {post.title}
                                                 </h3>
                                                 {post.excerpt && (
@@ -923,7 +923,7 @@ export default function Home({ services, hasMoreServices, featuredProduct, testi
                                                         <CalendarDays className="h-3.5 w-3.5" />
                                                         <span>{post.published_at}</span>
                                                     </div>
-                                                    <div className="flex items-center gap-1 text-[#2563EB] font-medium">
+                                                    <div className="flex items-center gap-1 text-[#0EA5E9] font-medium">
                                                         Read More <ChevronRight className="h-3.5 w-3.5 group-hover:translate-x-0.5 transition-transform" />
                                                     </div>
                                                 </div>
@@ -941,7 +941,7 @@ export default function Home({ services, hasMoreServices, featuredProduct, testi
                 SECTION 7 — FINAL CTA
             ═══════════════════════════════════════════════ */}
             <section
-                className="py-24 bg-gradient-to-br from-[#1E3A8A] via-[#2563EB] to-[#3B82F6] text-white text-center overflow-hidden relative"
+                className="py-24 bg-gradient-to-br from-[#0B2A4D] via-[#0EA5E9] to-[#0EA5E9] text-white text-center overflow-hidden relative"
                 ref={ctaRef}
             >
                 {/* Background glow */}
@@ -989,7 +989,7 @@ export default function Home({ services, hasMoreServices, featuredProduct, testi
                                 whileTap={{ scale: 0.97 }}
                                 transition={{ type: 'spring', stiffness: 300, damping: 20 }}
                             >
-                                <Button size="lg" className="bg-white text-[#2563EB] hover:bg-gray-50 rounded-full px-10 shadow-xl shadow-blue-950/30 font-bold text-base">
+                                <Button size="lg" className="bg-white text-[#0EA5E9] hover:bg-gray-50 rounded-full px-10 shadow-xl shadow-sky-950/30 font-bold text-base">
                                     Get a Free Quote <ArrowRight className="ml-2 h-5 w-5" />
                                 </Button>
                             </motion.div>

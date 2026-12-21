@@ -46,8 +46,8 @@ export default function ProductsIndex({ products }: Props) {
         <PublicLayout>
             <SeoHead
                 title="Our Software Products"
-                description="Discover NobelIQ Technologies software products including Statement2Books — built for CA firms and finance teams across India."
-                keywords="Statement2Books, bank statement to Tally, CA firm software, accounting automation, NobelIQ Technologies products"
+                description="Discover NobelCraft Technologies software products including Statement2Books — built for CA firms and finance teams across India."
+                keywords="Statement2Books, bank statement to Tally, CA firm software, accounting automation, NobelCraft Technologies products"
             />
 
             {/* Compact header */}
@@ -61,11 +61,11 @@ export default function ProductsIndex({ products }: Props) {
             {featured && (
                 <section
                     ref={spotlightRef}
-                    className="relative overflow-hidden bg-gradient-to-br from-[#0F172A] via-[#1E3A8A] to-[#0F172A] text-white mt-4 mx-4 sm:mx-6 lg:mx-8 rounded-3xl"
+                    className="relative overflow-hidden bg-gradient-to-br from-[#0F172A] via-[#0B2A4D] to-[#0F172A] text-white mt-4 mx-4 sm:mx-6 lg:mx-8 rounded-3xl"
                 >
                     {/* Decorative floating blobs */}
                     <motion.div
-                        className="absolute top-0 left-1/4 w-72 h-72 bg-blue-500/20 rounded-full blur-3xl pointer-events-none"
+                        className="absolute top-0 left-1/4 w-72 h-72 bg-sky-500/20 rounded-full blur-3xl pointer-events-none"
                         animate={{ y: [0, -20, 0] }}
                         transition={{ duration: 6, repeat: Infinity, ease: 'easeInOut' }}
                     />
@@ -88,7 +88,7 @@ export default function ProductsIndex({ products }: Props) {
 
                             <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight mb-4">
                                 Meet{' '}
-                                <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-400">
+                                <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 to-cyan-400">
                                     {featured.name}
                                 </span>
                             </h2>
@@ -139,7 +139,7 @@ export default function ProductsIndex({ products }: Props) {
                                 <StatementSimulatorPreview />
                             ) : (
                                 <div className="w-full max-w-md aspect-square rounded-2xl border border-white/10 bg-white/5 flex items-center justify-center">
-                                    <Sparkles className="h-16 w-16 text-blue-300" />
+                                    <Sparkles className="h-16 w-16 text-sky-300" />
                                 </div>
                             )}
                         </motion.div>
@@ -168,7 +168,7 @@ export default function ProductsIndex({ products }: Props) {
             <section className="bg-[#F8FAFC] py-20 mt-4" ref={gridRef}>
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="text-center mb-10">
-                        <Badge variant="secondary" className="mb-3 bg-blue-50 text-[#2563EB] border-0 text-xs font-semibold uppercase tracking-wider px-4 py-1.5">
+                        <Badge variant="secondary" className="mb-3 bg-sky-50 text-[#0EA5E9] border-0 text-xs font-semibold uppercase tracking-wider px-4 py-1.5">
                             All Products
                         </Badge>
                         <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
@@ -195,8 +195,8 @@ export default function ProductsIndex({ products }: Props) {
                                         transition={{ type: 'spring', stiffness: 400, damping: 25 }}
                                     >
                                         <div className="flex items-start justify-between mb-4">
-                                            <div className="w-11 h-11 rounded-xl bg-blue-50 flex items-center justify-center transition-transform duration-150 group-hover:scale-110">
-                                                <Package className="h-5 w-5 text-[#2563EB]" />
+                                            <div className="w-11 h-11 rounded-xl bg-sky-50 flex items-center justify-center transition-transform duration-150 group-hover:scale-110">
+                                                <Package className="h-5 w-5 text-[#0EA5E9]" />
                                             </div>
                                             {product.is_featured && (
                                                 <Badge className="bg-orange-50 text-orange-600 border-0 text-[10px] font-bold uppercase tracking-wide px-2.5 py-1">
@@ -220,7 +220,7 @@ export default function ProductsIndex({ products }: Props) {
                                             </ul>
                                         )}
 
-                                        <div className="mt-5 flex items-center gap-1 text-[#2563EB] text-sm font-medium">
+                                        <div className="mt-5 flex items-center gap-1 text-[#0EA5E9] text-sm font-medium">
                                             Learn More <ArrowRight className="h-3.5 w-3.5 transition-transform duration-150 group-hover:translate-x-1" />
                                         </div>
                                     </motion.div>
@@ -249,7 +249,7 @@ export default function ProductsIndex({ products }: Props) {
                         Our bespoke software development service is designed exactly for you.
                     </p>
                     <Link href="/services/custom-software-development">
-                        <Button className="bg-[#2563EB] hover:bg-[#1D4ED8] rounded-full px-8">
+                        <Button className="bg-[#0EA5E9] hover:bg-[#0284C7] rounded-full px-8">
                             View Custom Development
                             <ArrowRight className="ml-2 h-4 w-4" />
                         </Button>

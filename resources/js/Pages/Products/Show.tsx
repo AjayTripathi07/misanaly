@@ -219,8 +219,8 @@ export default function ProductShow({ product, faqs, stats }: Props) {
             ═══════════════════════════════════════════════════════════════ */}
             <section className="min-h-screen bg-[#0F172A] text-white relative overflow-hidden flex items-center">
                 {/* Background glow blobs */}
-                <div className="absolute top-1/3 left-1/4 w-[500px] h-[500px] bg-blue-600/10 rounded-full blur-3xl pointer-events-none" />
-                <div className="absolute bottom-1/4 right-1/4 w-[400px] h-[400px] bg-indigo-600/8 rounded-full blur-3xl pointer-events-none" />
+                <div className="absolute top-1/3 left-1/4 w-[500px] h-[500px] bg-sky-600/10 rounded-full blur-3xl pointer-events-none" />
+                <div className="absolute bottom-1/4 right-1/4 w-[400px] h-[400px] bg-sky-600/8 rounded-full blur-3xl pointer-events-none" />
 
                 <div className="relative w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
                     <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
@@ -249,7 +249,7 @@ export default function ProductShow({ product, faqs, stats }: Props) {
                                 transition={{ duration: dur(0.4), delay: 0.05 }}
                                 className="mb-4"
                             >
-                                <span className="inline-flex items-center gap-2 bg-blue-500/20 border border-blue-500/40 text-blue-300 text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full">
+                                <span className="inline-flex items-center gap-2 bg-sky-500/20 border border-sky-500/40 text-sky-300 text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full">
                                     🤖 AI-Powered · 100% Offline · Tally Ready
                                 </span>
                             </motion.div>
@@ -262,12 +262,12 @@ export default function ProductShow({ product, faqs, stats }: Props) {
                                 transition={{ duration: dur(0.7), delay: 0.2 }}
                             >
                                 Your Bank Statements.<br />
-                                <span className="text-blue-400">Booked in Minutes.</span>
+                                <span className="text-sky-400">Booked in Minutes.</span>
                             </motion.h1>
 
                             {/* Subheadline */}
                             <motion.p
-                                className="text-blue-200 text-xl mt-4 leading-relaxed max-w-lg"
+                                className="text-sky-200 text-xl mt-4 leading-relaxed max-w-lg"
                                 initial={{ opacity: 0 }}
                                 animate={{ opacity: 1 }}
                                 transition={{ duration: dur(0.4), delay: 0.4 }}
@@ -326,7 +326,7 @@ export default function ProductShow({ product, faqs, stats }: Props) {
                                     {['SK', 'PR', 'AM', 'VT', 'NJ', 'RS'].map((initials, i) => (
                                         <div
                                             key={i}
-                                            className={`w-7 h-7 rounded-full border-2 border-[#0F172A] flex items-center justify-center text-[10px] font-bold text-white ${['bg-blue-500', 'bg-emerald-500', 'bg-violet-500', 'bg-orange-500', 'bg-pink-500', 'bg-teal-500'][i]}`}
+                                            className={`w-7 h-7 rounded-full border-2 border-[#0F172A] flex items-center justify-center text-[10px] font-bold text-white ${['bg-sky-500', 'bg-emerald-500', 'bg-violet-500', 'bg-orange-500', 'bg-pink-500', 'bg-teal-500'][i]}`}
                                         >
                                             {initials}
                                         </div>
@@ -385,7 +385,7 @@ export default function ProductShow({ product, faqs, stats }: Props) {
                     {[...['SBI', 'HDFC Bank', 'ICICI Bank', 'Axis Bank', 'Kotak', 'PNB', 'Tally Prime', 'BOB', 'Canara', 'Yes Bank'],
                       ...['SBI', 'HDFC Bank', 'ICICI Bank', 'Axis Bank', 'Kotak', 'PNB', 'Tally Prime', 'BOB', 'Canara', 'Yes Bank']].map((name, i) => (
                         <span key={i} className="flex items-center gap-2 mx-8 text-sm font-semibold text-[#0F172A]/40 whitespace-nowrap uppercase tracking-wider">
-                            <span className="w-1.5 h-1.5 rounded-full bg-[#2563EB]/40 flex-shrink-0" />
+                            <span className="w-1.5 h-1.5 rounded-full bg-[#0EA5E9]/40 flex-shrink-0" />
                             {name}
                         </span>
                     ))}
@@ -398,7 +398,7 @@ export default function ProductShow({ product, faqs, stats }: Props) {
             <section className="py-20 bg-white">
                 <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="text-center mb-12">
-                        <Badge variant="secondary" className="mb-3 bg-blue-50 text-[#2563EB] border-0 text-xs font-semibold uppercase tracking-wider px-4 py-1.5">
+                        <Badge variant="secondary" className="mb-3 bg-sky-50 text-[#0EA5E9] border-0 text-xs font-semibold uppercase tracking-wider px-4 py-1.5">
                             The Difference
                         </Badge>
                         <h2 className="font-heading text-3xl sm:text-4xl font-extrabold text-[#0F172A] tracking-tight mt-3">
@@ -533,7 +533,7 @@ export default function ProductShow({ product, faqs, stats }: Props) {
                     >
                         <Badge
                             variant="secondary"
-                            className="mb-3 bg-blue-50 text-[#2563EB] border-0 text-xs font-semibold uppercase tracking-wider px-4 py-1.5"
+                            className="mb-3 bg-sky-50 text-[#0EA5E9] border-0 text-xs font-semibold uppercase tracking-wider px-4 py-1.5"
                         >
                             Features
                         </Badge>
@@ -557,8 +557,8 @@ export default function ProductShow({ product, faqs, stats }: Props) {
                                     animate={featuresInView ? { opacity: 1, y: 0 } : {}}
                                     transition={{ duration: dur(0.5), delay: (i % 6) * 0.08 }}
                                 >
-                                    <div className="w-11 h-11 rounded-xl bg-blue-500/10 flex items-center justify-center mb-4">
-                                        <Icon className="h-5 w-5 text-[#2563EB]" />
+                                    <div className="w-11 h-11 rounded-xl bg-sky-500/10 flex items-center justify-center mb-4">
+                                        <Icon className="h-5 w-5 text-[#0EA5E9]" />
                                     </div>
                                     <h3 className="font-bold text-[#0F172A] text-sm mb-2">{feature.title}</h3>
                                     <p className="text-[#0F172A]/60 text-xs leading-relaxed">{feature.description}</p>
@@ -587,7 +587,7 @@ export default function ProductShow({ product, faqs, stats }: Props) {
                     >
                         <Badge
                             variant="secondary"
-                            className="mb-3 bg-blue-50 text-[#2563EB] border-0 text-xs font-semibold uppercase tracking-wider px-4 py-1.5"
+                            className="mb-3 bg-sky-50 text-[#0EA5E9] border-0 text-xs font-semibold uppercase tracking-wider px-4 py-1.5"
                         >
                             How It Works
                         </Badge>
@@ -615,7 +615,7 @@ export default function ProductShow({ product, faqs, stats }: Props) {
 
                     {/* Steps */}
                     <div className="relative max-w-3xl mx-auto">
-                        <div className="absolute left-8 top-12 bottom-12 w-0.5 bg-gradient-to-b from-[#2563EB] to-blue-200 hidden sm:block" />
+                        <div className="absolute left-8 top-12 bottom-12 w-0.5 bg-gradient-to-b from-[#0EA5E9] to-sky-200 hidden sm:block" />
 
                         <div className="space-y-12">
                             {HOW_IT_WORKS.map((step, i) => (
@@ -627,7 +627,7 @@ export default function ProductShow({ product, faqs, stats }: Props) {
                                     transition={{ duration: dur(0.6), delay: i * 0.2 }}
                                 >
                                     <motion.div
-                                        className="w-16 h-16 rounded-full bg-[#2563EB] flex items-center justify-center text-white text-xl font-bold flex-shrink-0 relative z-10 shadow-lg shadow-blue-500/30"
+                                        className="w-16 h-16 rounded-full bg-[#0EA5E9] flex items-center justify-center text-white text-xl font-bold flex-shrink-0 relative z-10 shadow-lg shadow-sky-500/30"
                                         initial={{ scale: 0 }}
                                         animate={howItWorksInView ? { scale: 1 } : {}}
                                         transition={{
@@ -662,7 +662,7 @@ export default function ProductShow({ product, faqs, stats }: Props) {
                         animate={demoInView ? { opacity: 1, y: 0 } : {}}
                         transition={{ duration: dur(0.5) }}
                     >
-                        <Badge className="mb-3 bg-blue-500/20 text-blue-300 border border-blue-500/30 text-xs font-semibold uppercase tracking-wider px-4 py-1.5">
+                        <Badge className="mb-3 bg-sky-500/20 text-sky-300 border border-sky-500/30 text-xs font-semibold uppercase tracking-wider px-4 py-1.5">
                             Product Preview
                         </Badge>
                         <h2 className="font-heading text-3xl sm:text-4xl font-extrabold text-white tracking-tight mt-3">
@@ -683,7 +683,7 @@ export default function ProductShow({ product, faqs, stats }: Props) {
                         <img
                             src="/images/products/bank2books/hero-banner.png"
                             alt="Statement2Books app on laptop and mobile showing financial dashboard"
-                            className="w-full h-auto rounded-2xl shadow-2xl shadow-blue-900/40 object-cover"
+                            className="w-full h-auto rounded-2xl shadow-2xl shadow-sky-900/40 object-cover"
                         />
                     </motion.div>
 
@@ -719,11 +719,11 @@ export default function ProductShow({ product, faqs, stats }: Props) {
 
                     <div className="mt-12 flex flex-col items-center gap-4">
                         <div className="relative inline-flex items-center justify-center">
-                            <span className="absolute w-16 h-16 rounded-full bg-blue-500/30 animate-ping" />
+                            <span className="absolute w-16 h-16 rounded-full bg-sky-500/30 animate-ping" />
                             <Link href="/request-demo">
                                 <Button
                                     size="lg"
-                                    className="relative bg-[#2563EB] hover:bg-[#1D4ED8] rounded-full w-16 h-16 p-0 shadow-xl shadow-blue-900/50"
+                                    className="relative bg-[#0EA5E9] hover:bg-[#0284C7] rounded-full w-16 h-16 p-0 shadow-xl shadow-sky-900/50"
                                 >
                                     <Play className="h-6 w-6" />
                                 </Button>
@@ -747,7 +747,7 @@ export default function ProductShow({ product, faqs, stats }: Props) {
                     >
                         <Badge
                             variant="secondary"
-                            className="mb-3 bg-blue-50 text-[#2563EB] border-0 text-xs font-semibold uppercase tracking-wider px-4 py-1.5"
+                            className="mb-3 bg-sky-50 text-[#0EA5E9] border-0 text-xs font-semibold uppercase tracking-wider px-4 py-1.5"
                         >
                             Pricing
                         </Badge>
@@ -790,7 +790,7 @@ export default function ProductShow({ product, faqs, stats }: Props) {
                                     whileHover={{ y: prefersReduced ? 0 : -8, transition: { duration: 0.2 } }}
                                     className={`relative rounded-2xl border-2 p-8 flex flex-col ${
                                         tier.is_popular
-                                            ? 'border-[#2563EB] bg-[#2563EB] text-white shadow-2xl shadow-blue-200'
+                                            ? 'border-[#0EA5E9] bg-[#0EA5E9] text-white shadow-2xl shadow-sky-200'
                                             : 'border-gray-100 bg-white text-[#0F172A] shadow-sm'
                                     }`}
                                 >
@@ -838,7 +838,7 @@ export default function ProductShow({ product, faqs, stats }: Props) {
                                             onClick={scrollToWaitlist}
                                             className={`w-full rounded-full ${
                                                 tier.is_popular
-                                                    ? 'bg-white text-[#2563EB] hover:bg-blue-50'
+                                                    ? 'bg-white text-[#0EA5E9] hover:bg-sky-50'
                                                     : 'bg-orange-500 text-white hover:bg-orange-600'
                                             }`}
                                         >
@@ -852,7 +852,7 @@ export default function ProductShow({ product, faqs, stats }: Props) {
                         <div className="text-center py-12">
                             <p className="text-[#0F172A]/50">
                                 Pricing details coming soon.{' '}
-                                <button onClick={scrollToWaitlist} className="text-[#2563EB] hover:underline">
+                                <button onClick={scrollToWaitlist} className="text-[#0EA5E9] hover:underline">
                                     Join the waitlist
                                 </button>{' '}
                                 for early access.
@@ -868,11 +868,11 @@ export default function ProductShow({ product, faqs, stats }: Props) {
             <section
                 id="waitlist"
                 ref={waitlistRef}
-                className="py-24 bg-gradient-to-br from-[#1E3A8A] via-[#1D4ED8] to-[#4F46E5] text-white relative overflow-hidden"
+                className="py-24 bg-gradient-to-br from-[#0B2A4D] via-[#0284C7] to-[#4F46E5] text-white relative overflow-hidden"
             >
                 {/* Background blobs */}
                 <div className="absolute top-0 right-0 w-96 h-96 bg-white/5 rounded-full blur-3xl pointer-events-none" />
-                <div className="absolute bottom-0 left-0 w-80 h-80 bg-indigo-400/10 rounded-full blur-3xl pointer-events-none" />
+                <div className="absolute bottom-0 left-0 w-80 h-80 bg-sky-400/10 rounded-full blur-3xl pointer-events-none" />
 
                 <div className="relative max-w-2xl mx-auto px-4 sm:px-6">
                     {/* Header */}
@@ -889,7 +889,7 @@ export default function ProductShow({ product, faqs, stats }: Props) {
                         <h2 className="font-heading text-3xl sm:text-4xl font-extrabold tracking-tight">
                             Reserve Your Free 45-Day Trial
                         </h2>
-                        <p className="text-blue-100/80 mt-3 text-lg">
+                        <p className="text-sky-100/80 mt-3 text-lg">
                             Statement2Books launches soon. Be first in line — early access users get a 45-day free trial.
                         </p>
                     </motion.div>
@@ -914,8 +914,8 @@ export default function ProductShow({ product, faqs, stats }: Props) {
                                         <CheckCheck className="h-8 w-8 text-green-300" />
                                     </div>
                                     <h3 className="text-2xl font-bold mb-2">You're on the list!</h3>
-                                    <p className="text-blue-100/80">{waitlistSuccess}</p>
-                                    <p className="mt-4 text-sm text-blue-200/60">
+                                    <p className="text-sky-100/80">{waitlistSuccess}</p>
+                                    <p className="mt-4 text-sm text-sky-200/60">
                                         Share with fellow CAs and accountants to help them get early access too.
                                     </p>
                                 </motion.div>
@@ -931,7 +931,7 @@ export default function ProductShow({ product, faqs, stats }: Props) {
                                         {/* Name + Email */}
                                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                                             <div>
-                                                <label className="block text-xs font-semibold text-blue-100/70 uppercase tracking-wider mb-1.5">
+                                                <label className="block text-xs font-semibold text-sky-100/70 uppercase tracking-wider mb-1.5">
                                                     Full Name *
                                                 </label>
                                                 <div className="relative">
@@ -948,7 +948,7 @@ export default function ProductShow({ product, faqs, stats }: Props) {
                                                 {wlErrors.name && <p className="text-red-300 text-xs mt-1">{wlErrors.name}</p>}
                                             </div>
                                             <div>
-                                                <label className="block text-xs font-semibold text-blue-100/70 uppercase tracking-wider mb-1.5">
+                                                <label className="block text-xs font-semibold text-sky-100/70 uppercase tracking-wider mb-1.5">
                                                     Email *
                                                 </label>
                                                 <div className="relative">
@@ -969,7 +969,7 @@ export default function ProductShow({ product, faqs, stats }: Props) {
                                         {/* Phone + Company */}
                                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                                             <div>
-                                                <label className="block text-xs font-semibold text-blue-100/70 uppercase tracking-wider mb-1.5">
+                                                <label className="block text-xs font-semibold text-sky-100/70 uppercase tracking-wider mb-1.5">
                                                     Phone *
                                                 </label>
                                                 <div className="relative">
@@ -986,7 +986,7 @@ export default function ProductShow({ product, faqs, stats }: Props) {
                                                 {wlErrors.phone && <p className="text-red-300 text-xs mt-1">{wlErrors.phone}</p>}
                                             </div>
                                             <div>
-                                                <label className="block text-xs font-semibold text-blue-100/70 uppercase tracking-wider mb-1.5">
+                                                <label className="block text-xs font-semibold text-sky-100/70 uppercase tracking-wider mb-1.5">
                                                     Firm / Company
                                                 </label>
                                                 <div className="relative">
@@ -1004,7 +1004,7 @@ export default function ProductShow({ product, faqs, stats }: Props) {
 
                                         {/* Remark */}
                                         <div>
-                                            <label className="block text-xs font-semibold text-blue-100/70 uppercase tracking-wider mb-1.5">
+                                            <label className="block text-xs font-semibold text-sky-100/70 uppercase tracking-wider mb-1.5">
                                                 How will you use Statement2Books? <span className="font-normal normal-case">(optional)</span>
                                             </label>
                                             <textarea
@@ -1019,7 +1019,7 @@ export default function ProductShow({ product, faqs, stats }: Props) {
                                         {/* Benefits reminder */}
                                         <div className="flex items-start gap-3 bg-white/8 rounded-xl px-4 py-3">
                                             <Rocket className="h-4 w-4 text-orange-300 mt-0.5 flex-shrink-0" />
-                                            <p className="text-xs text-blue-100/70 leading-relaxed">
+                                            <p className="text-xs text-sky-100/70 leading-relaxed">
                                                 Early access users get <strong className="text-white">a 45-day free trial</strong> when Statement2Books launches — no credit card needed to reserve your spot.
                                             </p>
                                         </div>
@@ -1057,12 +1057,12 @@ export default function ProductShow({ product, faqs, stats }: Props) {
                     >
                         <div className="flex -space-x-2">
                             {['SK','PR','AM','VT','NJ','RS'].map((initials, i) => (
-                                <div key={i} className={`w-7 h-7 rounded-full border-2 border-blue-700 flex items-center justify-center text-[10px] font-bold text-white ${['bg-blue-500','bg-emerald-500','bg-violet-500','bg-orange-500','bg-pink-500','bg-teal-500'][i]}`}>
+                                <div key={i} className={`w-7 h-7 rounded-full border-2 border-sky-700 flex items-center justify-center text-[10px] font-bold text-white ${['bg-sky-500','bg-emerald-500','bg-violet-500','bg-orange-500','bg-pink-500','bg-teal-500'][i]}`}>
                                     {initials}
                                 </div>
                             ))}
                         </div>
-                        <span className="text-blue-200/60 text-sm"><strong className="text-white">99+</strong> CA firms &amp; accountants already on the waitlist</span>
+                        <span className="text-sky-200/60 text-sm"><strong className="text-white">99+</strong> CA firms &amp; accountants already on the waitlist</span>
                     </motion.div>
                 </div>
             </section>
@@ -1081,7 +1081,7 @@ export default function ProductShow({ product, faqs, stats }: Props) {
                         >
                             <Badge
                                 variant="secondary"
-                                className="mb-3 bg-blue-50 text-[#2563EB] border-0 text-xs font-semibold uppercase tracking-wider px-4 py-1.5"
+                                className="mb-3 bg-sky-50 text-[#0EA5E9] border-0 text-xs font-semibold uppercase tracking-wider px-4 py-1.5"
                             >
                                 FAQ
                             </Badge>
@@ -1101,7 +1101,7 @@ export default function ProductShow({ product, faqs, stats }: Props) {
                                 >
                                     <button
                                         onClick={() => setOpenFaq(openFaq === faq.id ? null : faq.id)}
-                                        className="w-full flex items-center justify-between px-6 py-4 text-left bg-[#F8FAFC] hover:bg-blue-50 transition-colors"
+                                        className="w-full flex items-center justify-between px-6 py-4 text-left bg-[#F8FAFC] hover:bg-sky-50 transition-colors"
                                     >
                                         <span className="font-semibold text-[#0F172A]">{faq.question}</span>
                                         <motion.div animate={{ rotate: openFaq === faq.id ? 180 : 0 }} transition={{ duration: dur(0.25) }}>

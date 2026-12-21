@@ -137,7 +137,7 @@ export default function AdminBlogCreate({ categories: initialCategories }: Props
                                     <Label htmlFor="slug" className="text-sm font-medium text-[#0F172A]">
                                         Slug <span className="text-red-500">*</span>
                                     </Label>
-                                    <div className="mt-1 flex items-center gap-0 border border-gray-200 rounded-lg overflow-hidden focus-within:ring-2 focus-within:ring-[#2563EB]/20 focus-within:border-[#2563EB]">
+                                    <div className="mt-1 flex items-center gap-0 border border-gray-200 rounded-lg overflow-hidden focus-within:ring-2 focus-within:ring-[#0EA5E9]/20 focus-within:border-[#0EA5E9]">
                                         <span className="px-3 py-2 bg-gray-50 text-xs text-[#0F172A]/40 border-r border-gray-200 flex-shrink-0">
                                             /blog/
                                         </span>
@@ -207,7 +207,7 @@ export default function AdminBlogCreate({ categories: initialCategories }: Props
                                 <Button
                                     type="button"
                                     variant="outline"
-                                    className="w-full border-gray-200 text-[#0F172A]/70 hover:border-[#2563EB] hover:text-[#2563EB]"
+                                    className="w-full border-gray-200 text-[#0F172A]/70 hover:border-[#0EA5E9] hover:text-[#0EA5E9]"
                                     disabled={processing}
                                     onClick={(e) => handleSubmit(e, 'draft')}
                                 >
@@ -216,7 +216,7 @@ export default function AdminBlogCreate({ categories: initialCategories }: Props
                                 </Button>
                                 <Button
                                     type="button"
-                                    className="w-full bg-[#2563EB] text-white hover:bg-[#1D4ED8]"
+                                    className="w-full bg-[#0EA5E9] text-white hover:bg-[#0284C7]"
                                     disabled={processing}
                                     onClick={(e) => handleSubmit(e, 'published')}
                                 >
@@ -238,7 +238,7 @@ export default function AdminBlogCreate({ categories: initialCategories }: Props
                                         key={s}
                                         className={`flex items-center gap-3 px-3 py-2.5 rounded-xl cursor-pointer border transition-colors ${
                                             data.status === s
-                                                ? 'border-[#2563EB] bg-blue-50'
+                                                ? 'border-[#0EA5E9] bg-sky-50'
                                                 : 'border-gray-100 hover:border-gray-200'
                                         }`}
                                     >
@@ -248,9 +248,9 @@ export default function AdminBlogCreate({ categories: initialCategories }: Props
                                             value={s}
                                             checked={data.status === s}
                                             onChange={() => setData('status', s)}
-                                            className="accent-[#2563EB]"
+                                            className="accent-[#0EA5E9]"
                                         />
-                                        <span className={`text-sm font-medium capitalize ${data.status === s ? 'text-[#2563EB]' : 'text-[#0F172A]/70'}`}>
+                                        <span className={`text-sm font-medium capitalize ${data.status === s ? 'text-[#0EA5E9]' : 'text-[#0F172A]/70'}`}>
                                             {s}
                                         </span>
                                     </label>
@@ -314,7 +314,7 @@ export default function AdminBlogCreate({ categories: initialCategories }: Props
                                         <Button
                                             type="button"
                                             size="sm"
-                                            className="bg-[#2563EB] text-white hover:bg-[#1D4ED8] flex-1"
+                                            className="bg-[#0EA5E9] text-white hover:bg-[#0284C7] flex-1"
                                             onClick={handleSaveCategory}
                                             disabled={savingCat}
                                         >
@@ -334,7 +334,7 @@ export default function AdminBlogCreate({ categories: initialCategories }: Props
                                 <button
                                     type="button"
                                     onClick={() => setShowNewCat(true)}
-                                    className="mt-2 flex items-center gap-1 text-xs text-[#2563EB] hover:underline"
+                                    className="mt-2 flex items-center gap-1 text-xs text-[#0EA5E9] hover:underline"
                                 >
                                     <Plus className="h-3 w-3" />
                                     Add new category

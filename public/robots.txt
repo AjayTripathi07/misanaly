@@ -6,4 +6,4 @@ Disallow: /register
 Disallow: /dashboard
 Disallow: /profile
 
-Sitemap: https://misanaly.in/sitemap.xml
+Sitemap: https://nobelcraft.in/sitemap.xml

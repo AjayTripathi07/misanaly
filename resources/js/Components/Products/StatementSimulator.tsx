@@ -117,10 +117,10 @@ export default function StatementSimulator() {
                 transition={{ duration: 4, repeat: Infinity, ease: 'easeInOut' }}
                 className="absolute -top-5 -right-4 z-10 bg-white text-[#0F172A] text-xs font-semibold rounded-full px-4 py-2 shadow-xl flex items-center gap-1.5"
             >
-                ⏱ Time Saved · <span className="font-mono text-[#2563EB]">3 hrs/day</span>
+                ⏱ Time Saved · <span className="font-mono text-[#0EA5E9]">3 hrs/day</span>
             </motion.div>
 
-            <div className="rounded-2xl border border-blue-500/30 overflow-hidden shadow-2xl shadow-blue-900/40 bg-[#0D1117] min-h-[380px] flex flex-col">
+            <div className="rounded-2xl border border-sky-500/30 overflow-hidden shadow-2xl shadow-sky-900/40 bg-[#0D1117] min-h-[380px] flex flex-col">
                 {/* Title bar */}
                 <div className="flex items-center gap-2 px-4 py-3 bg-[#161B22] border-b border-white/10 flex-shrink-0">
                     <div className="w-3 h-3 rounded-full bg-red-500" />
@@ -134,7 +134,7 @@ export default function StatementSimulator() {
                         {step === 'upload' && (
                             <motion.div key="upload" {...variants} transition={{ duration: prefersReduced ? 0 : 0.3 }} className="flex-1 flex flex-col">
                                 <div className="border-2 border-dashed border-white/15 rounded-xl flex flex-col items-center justify-center py-8 mb-5 text-center">
-                                    <Upload className="h-8 w-8 text-blue-400 mb-2" />
+                                    <Upload className="h-8 w-8 text-sky-400 mb-2" />
                                     <p className="text-white text-sm font-medium">Select a bank to try the demo</p>
                                     <p className="text-gray-500 text-xs mt-1">No real file needed — sample data used</p>
                                 </div>
@@ -143,7 +143,7 @@ export default function StatementSimulator() {
                                         <button
                                             key={bank.id}
                                             onClick={() => startProcessing(bank)}
-                                            className="flex items-center gap-2 bg-white/5 hover:bg-white/10 border border-white/10 hover:border-blue-500/40 rounded-xl px-3 py-2.5 transition-colors"
+                                            className="flex items-center gap-2 bg-white/5 hover:bg-white/10 border border-white/10 hover:border-sky-500/40 rounded-xl px-3 py-2.5 transition-colors"
                                         >
                                             <span className={`w-6 h-6 rounded-md ${bank.color} flex items-center justify-center text-white text-[10px] font-bold flex-shrink-0`}>
                                                 {bank.name.charAt(0)}
@@ -158,12 +158,12 @@ export default function StatementSimulator() {
                         {step === 'processing' && (
                             <motion.div key="processing" {...variants} transition={{ duration: prefersReduced ? 0 : 0.3 }} className="flex-1 flex flex-col justify-center">
                                 <div className="flex items-center gap-2 mb-6 justify-center">
-                                    <Sparkles className="h-5 w-5 text-blue-400 animate-pulse" />
+                                    <Sparkles className="h-5 w-5 text-sky-400 animate-pulse" />
                                     <span className="text-white text-sm font-medium">Processing {selectedBank?.name} statement…</span>
                                 </div>
                                 <div className="h-1.5 bg-white/10 rounded-full overflow-hidden mb-3">
                                     <motion.div
-                                        className="h-full bg-gradient-to-r from-blue-500 to-cyan-400 rounded-full"
+                                        className="h-full bg-gradient-to-r from-sky-500 to-cyan-400 rounded-full"
                                         animate={{ width: `${progress}%` }}
                                         transition={{ duration: 0.1 }}
                                     />
@@ -209,7 +209,7 @@ export default function StatementSimulator() {
                                             </div>
                                             <p className="text-white text-xs truncate">{tx.description}</p>
                                             <div className="flex items-center justify-between mt-1">
-                                                <span className="text-blue-300 text-[11px]">{tx.ledger}</span>
+                                                <span className="text-sky-300 text-[11px]">{tx.ledger}</span>
                                                 <span className="text-white text-xs font-mono font-semibold">{tx.amount}</span>
                                             </div>
                                         </motion.div>
@@ -217,7 +217,7 @@ export default function StatementSimulator() {
                                 </div>
                                 <button
                                     onClick={() => setStep('success')}
-                                    className="bg-[#2563EB] hover:bg-[#1D4ED8] text-white text-sm font-semibold rounded-xl py-2.5 transition-colors"
+                                    className="bg-[#0EA5E9] hover:bg-[#0284C7] text-white text-sm font-semibold rounded-xl py-2.5 transition-colors"
                                 >
                                     Export to Tally
                                 </button>

@@ -25,7 +25,7 @@ function ToolBtn({ onClick, active, children, title }: ToolBtnProps) {
             title={title}
             className={cn(
                 'p-1.5 rounded text-sm transition-colors',
-                active ? 'bg-[#2563EB] text-white' : 'text-gray-600 hover:bg-gray-100',
+                active ? 'bg-[#0EA5E9] text-white' : 'text-gray-600 hover:bg-gray-100',
             )}
         >
             {children}
@@ -39,7 +39,7 @@ export default function TiptapEditor({ content, onChange, className }: TiptapEdi
             StarterKit,
             Link.configure({
                 openOnClick: false,
-                HTMLAttributes: { class: 'text-blue-600 underline' },
+                HTMLAttributes: { class: 'text-sky-600 underline' },
             }),
         ],
         content,

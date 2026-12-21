@@ -40,7 +40,7 @@ const whyUsItems = [
     { icon: Award, title: 'Proven Track Record', desc: '50+ projects delivered successfully across industries.' },
     { icon: Lightbulb, title: 'Innovation First', desc: "We stay ahead of technology trends so you don't have to." },
     { icon: Clock, title: 'On-Time Delivery', desc: 'We respect your deadlines with agile, milestone-driven delivery.' },
-    { icon: LifeBuoy, title: 'Dedicated Support', desc: 'Reachable Mon–Fri, 10 AM–7 PM for critical systems.' },
+    { icon: LifeBuoy, title: 'Dedicated Support', desc: 'Reachable Mon–Fri 9 AM–6 PM, Sat 10 AM–2 PM for critical systems.' },
     { icon: Target, title: 'Goal-Oriented', desc: 'Every decision we make is aligned with your business objectives.' },
     { icon: Heart, title: 'Client-Centric', desc: 'Your success is our success. We go the extra mile, every time.' },
     { icon: Handshake, title: 'Long-term Partnership', desc: 'We build relationships, not just software.' },
@@ -65,7 +65,7 @@ const stagger = {
 
 /* Shared accent palette — matches the SERVICE_COLORS rotation used on Home/Services */
 const ACCENT_COLORS = [
-    { bg: 'bg-blue-500/10', icon: 'text-[#2563EB]', border: 'border-blue-500/20', ring: 'ring-blue-500/25', grad: 'from-blue-400 to-blue-600' },
+    { bg: 'bg-sky-500/10', icon: 'text-[#0EA5E9]', border: 'border-sky-500/20', ring: 'ring-sky-500/25', grad: 'from-sky-400 to-sky-600' },
     { bg: 'bg-teal-500/10', icon: 'text-[#0D9488]', border: 'border-teal-500/20', ring: 'ring-teal-500/25', grad: 'from-teal-400 to-teal-600' },
     { bg: 'bg-violet-500/10', icon: 'text-[#6366F1]', border: 'border-violet-500/20', ring: 'ring-violet-500/25', grad: 'from-violet-400 to-violet-600' },
     { bg: 'bg-amber-500/10', icon: 'text-[#D97706]', border: 'border-amber-500/20', ring: 'ring-amber-500/25', grad: 'from-amber-400 to-amber-600' },
@@ -90,7 +90,7 @@ export default function About({ teamMembers }: Props) {
         <PublicLayout>
             <SeoHead
                 title="About Us"
-                description="Learn about NobelIQ Technologies — our mission, team, and commitment to delivering quality IT solutions and software products for Indian businesses."
+                description="Learn about NobelCraft Technologies — our mission, team, and commitment to delivering quality IT solutions and software products for Indian businesses."
             />
 
             {/* Compact Hero */}
@@ -111,7 +111,7 @@ export default function About({ teamMembers }: Props) {
             <section className="bg-white py-20">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 max-w-6xl mx-auto px-4">
                     <div className="rounded-2xl bg-[#F8FAFC] p-8 border border-gray-100">
-                        <div className="w-12 h-12 rounded-xl bg-[#2563EB] flex items-center justify-center mb-4">
+                        <div className="w-12 h-12 rounded-xl bg-[#0EA5E9] flex items-center justify-center mb-4">
                             <Target className="h-6 w-6 text-white" />
                         </div>
                         <h2 className="font-bold text-xl text-[#0F172A]">Our Mission</h2>
@@ -122,7 +122,7 @@ export default function About({ teamMembers }: Props) {
                     </div>
 
                     <div className="rounded-2xl bg-[#F8FAFC] p-8 border border-gray-100">
-                        <div className="w-12 h-12 rounded-xl bg-[#2563EB] flex items-center justify-center mb-4">
+                        <div className="w-12 h-12 rounded-xl bg-[#0EA5E9] flex items-center justify-center mb-4">
                             <Lightbulb className="h-6 w-6 text-white" />
                         </div>
                         <h2 className="font-bold text-xl text-[#0F172A]">Our Vision</h2>
@@ -264,7 +264,7 @@ export default function About({ teamMembers }: Props) {
 
                                             {!isLastInRow && (
                                                 <motion.div
-                                                    className="h-0.5 flex-1 mt-8 lg:mt-10 bg-gradient-to-r from-[#2563EB] to-violet-500 origin-left"
+                                                    className="h-0.5 flex-1 mt-8 lg:mt-10 bg-gradient-to-r from-[#0EA5E9] to-violet-500 origin-left"
                                                     initial={{ scaleX: 0 }}
                                                     animate={whyInView ? { scaleX: 1 } : {}}
                                                     transition={{ duration: 0.5, delay: globalIdx * 0.1 + 0.3 }}
@@ -279,7 +279,7 @@ export default function About({ teamMembers }: Props) {
                         {/* Connector between the two rows, dropping from the end of row 1 to the start of row 2 */}
                         <div className="flex justify-end pr-[52px] lg:pr-[68px] -my-2 pointer-events-none">
                             <motion.div
-                                className="w-0.5 h-8 bg-gradient-to-b from-[#2563EB] to-violet-500 origin-top"
+                                className="w-0.5 h-8 bg-gradient-to-b from-[#0EA5E9] to-violet-500 origin-top"
                                 initial={{ scaleY: 0 }}
                                 animate={whyInView ? { scaleY: 1 } : {}}
                                 transition={{ duration: 0.4, delay: 0.45 }}
@@ -290,7 +290,7 @@ export default function About({ teamMembers }: Props) {
                     {/* ── Mobile/tablet: single vertical path ── */}
                     <div className="md:hidden relative">
                         <motion.div
-                            className="absolute left-5 top-2 bottom-2 w-0.5 bg-gradient-to-b from-[#2563EB] to-violet-500 origin-top"
+                            className="absolute left-5 top-2 bottom-2 w-0.5 bg-gradient-to-b from-[#0EA5E9] to-violet-500 origin-top"
                             initial={{ scaleY: 0 }}
                             animate={whyInView ? { scaleY: 1 } : {}}
                             transition={{ duration: 0.8 }}
@@ -365,7 +365,7 @@ export default function About({ teamMembers }: Props) {
 
             {/* CTA — premium dark gradient with pattern */}
             <section
-                className="py-24 bg-gradient-to-br from-[#1E3A8A] via-[#2563EB] to-[#3B82F6] text-white text-center overflow-hidden relative"
+                className="py-24 bg-gradient-to-br from-[#0B2A4D] via-[#0EA5E9] to-[#0EA5E9] text-white text-center overflow-hidden relative"
                 ref={ctaRef}
             >
                 <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(255,255,255,0.08)_0%,transparent_60%)] pointer-events-none" />
@@ -396,7 +396,7 @@ export default function About({ teamMembers }: Props) {
                     <div className="flex flex-col sm:flex-row gap-4 justify-center">
                         <Link href="/get-quote">
                             <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.97 }} transition={{ type: 'spring', stiffness: 300, damping: 20 }}>
-                                <Button size="lg" className="bg-white text-[#2563EB] hover:bg-gray-50 rounded-full px-10 shadow-xl shadow-blue-950/30 font-bold text-base">
+                                <Button size="lg" className="bg-white text-[#0EA5E9] hover:bg-gray-50 rounded-full px-10 shadow-xl shadow-sky-950/30 font-bold text-base">
                                     Start a Project <ArrowRight className="ml-2 h-5 w-5" />
                                 </Button>
                             </motion.div>

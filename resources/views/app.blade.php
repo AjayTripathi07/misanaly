@@ -12,7 +12,7 @@
         <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
         <link rel="manifest" href="/site.webmanifest">
         <link rel="shortcut icon" href="/favicon.ico">
-        <meta name="theme-color" content="#2563EB">
+        <meta name="theme-color" content="#0EA5E9">
 
         <!-- Fonts -->
         <link rel="preconnect" href="https://fonts.googleapis.com">

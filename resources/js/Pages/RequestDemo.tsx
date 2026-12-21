@@ -69,7 +69,7 @@ export default function RequestDemo({ products }: Props) {
                         <h2 className="font-bold text-xl text-[#0F172A] mb-6">What to Expect</h2>
 
                         <div className="flex items-start gap-3 mb-5">
-                            <CheckCircle2 className="h-5 w-5 text-[#2563EB] flex-shrink-0 mt-0.5" />
+                            <CheckCircle2 className="h-5 w-5 text-[#0EA5E9] flex-shrink-0 mt-0.5" />
                             <div>
                                 <p className="font-semibold text-[#0F172A] text-sm">Personalised Walkthrough</p>
                                 <p className="text-[#0F172A]/60 text-sm mt-1">
@@ -79,7 +79,7 @@ export default function RequestDemo({ products }: Props) {
                         </div>
 
                         <div className="flex items-start gap-3 mb-5">
-                            <CheckCircle2 className="h-5 w-5 text-[#2563EB] flex-shrink-0 mt-0.5" />
+                            <CheckCircle2 className="h-5 w-5 text-[#0EA5E9] flex-shrink-0 mt-0.5" />
                             <div>
                                 <p className="font-semibold text-[#0F172A] text-sm">Live Q&amp;A</p>
                                 <p className="text-[#0F172A]/60 text-sm mt-1">
@@ -89,7 +89,7 @@ export default function RequestDemo({ products }: Props) {
                         </div>
 
                         <div className="flex items-start gap-3 mb-5">
-                            <CheckCircle2 className="h-5 w-5 text-[#2563EB] flex-shrink-0 mt-0.5" />
+                            <CheckCircle2 className="h-5 w-5 text-[#0EA5E9] flex-shrink-0 mt-0.5" />
                             <div>
                                 <p className="font-semibold text-[#0F172A] text-sm">Free of Charge</p>
                                 <p className="text-[#0F172A]/60 text-sm mt-1">
@@ -98,8 +98,8 @@ export default function RequestDemo({ products }: Props) {
                             </div>
                         </div>
 
-                        <div className="bg-blue-50 rounded-xl p-4 mt-6">
-                            <p className="text-sm text-[#2563EB]">
+                        <div className="bg-sky-50 rounded-xl p-4 mt-6">
+                            <p className="text-sm text-[#0EA5E9]">
                                 Demo sessions are available Monday–Friday, 10AM–5PM IST.
                             </p>
                         </div>
@@ -219,7 +219,7 @@ export default function RequestDemo({ products }: Props) {
 
                             <Button
                                 type="submit"
-                                className="w-full bg-[#2563EB] hover:bg-[#1D4ED8] text-white"
+                                className="w-full bg-[#0EA5E9] hover:bg-[#0284C7] text-white"
                                 disabled={processing}
                             >
                                 <Send className="h-4 w-4 mr-2" />

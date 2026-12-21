@@ -135,7 +135,7 @@ export default function TeamEdit({ member }: Props) {
                     </div>
 
                     <div className="flex items-center gap-3 pt-2">
-                        <Button type="submit" disabled={processing} className="bg-[#2563EB] hover:bg-[#1d4ed8] text-white">
+                        <Button type="submit" disabled={processing} className="bg-[#0EA5E9] hover:bg-[#1d4ed8] text-white">
                             {processing ? 'Saving…' : 'Save Changes'}
                         </Button>
                         <Link href={route('admin.team.index')}>

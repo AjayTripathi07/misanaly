@@ -53,7 +53,7 @@ interface StatCardConfig {
 
 /* ─── stat card config ─── */
 const STAT_CARDS: StatCardConfig[] = [
-    { key: 'total_leads', label: 'Total Leads', icon: Users, gradient: 'from-blue-500 to-blue-600', bg: 'bg-blue-50', iconColor: 'text-blue-600', ring: 'ring-blue-100' },
+    { key: 'total_leads', label: 'Total Leads', icon: Users, gradient: 'from-sky-500 to-sky-600', bg: 'bg-sky-50', iconColor: 'text-sky-600', ring: 'ring-sky-100' },
     { key: 'new_leads_week', label: 'New This Week', icon: TrendingUp, gradient: 'from-amber-500 to-orange-500', bg: 'bg-amber-50', iconColor: 'text-amber-600', ring: 'ring-amber-100' },
     { key: 'new_status_leads', label: 'Needs Attention', icon: AlertCircle, gradient: 'from-red-500 to-rose-500', bg: 'bg-red-50', iconColor: 'text-red-600', ring: 'ring-red-100' },
     { key: 'active_services', label: 'Active Services', icon: Briefcase, gradient: 'from-emerald-500 to-teal-500', bg: 'bg-emerald-50', iconColor: 'text-emerald-600', ring: 'ring-emerald-100' },
@@ -62,23 +62,23 @@ const STAT_CARDS: StatCardConfig[] = [
 ];
 
 const STATUS_COLORS: Record<string, string> = {
-    new: 'bg-blue-100 text-blue-700',
+    new: 'bg-sky-100 text-sky-700',
     contacted: 'bg-amber-100 text-amber-700',
     qualified: 'bg-violet-100 text-violet-700',
-    proposal: 'bg-indigo-100 text-indigo-700',
+    proposal: 'bg-sky-100 text-sky-700',
     converted: 'bg-emerald-100 text-emerald-700',
     won: 'bg-emerald-100 text-emerald-700',
     lost: 'bg-red-100 text-red-700',
 };
 
 const AVATAR_COLORS = [
-    'bg-blue-500',
+    'bg-sky-500',
     'bg-emerald-500',
     'bg-amber-500',
     'bg-violet-500',
     'bg-pink-500',
     'bg-cyan-500',
-    'bg-indigo-500',
+    'bg-sky-500',
     'bg-rose-500',
 ];
 
@@ -151,7 +151,7 @@ export default function Dashboard({ stats, recentLeads }: Props) {
                         <div className="flex items-center justify-between px-6 py-4 border-b border-gray-100">
                             <h2 className="font-semibold text-[#0F172A] text-sm">Recent Leads</h2>
                             <Link href="/admin/leads">
-                                <Button variant="ghost" size="sm" className="text-[#2563EB] text-xs gap-1 h-7">
+                                <Button variant="ghost" size="sm" className="text-[#0EA5E9] text-xs gap-1 h-7">
                                     View All <ArrowRight className="h-3 w-3" />
                                 </Button>
                             </Link>
@@ -197,7 +197,7 @@ export default function Dashboard({ stats, recentLeads }: Props) {
                                                 </td>
                                                 <td className="px-4 py-3">
                                                     <Link href={`/admin/leads/${lead.id}`}>
-                                                        <Button variant="ghost" size="sm" className="h-7 w-7 p-0 text-[#0F172A]/40 hover:text-[#2563EB]">
+                                                        <Button variant="ghost" size="sm" className="h-7 w-7 p-0 text-[#0F172A]/40 hover:text-[#0EA5E9]">
                                                             <Eye className="h-4 w-4" />
                                                         </Button>
                                                     </Link>
@@ -228,7 +228,7 @@ export default function Dashboard({ stats, recentLeads }: Props) {
                         <CardContent className="p-4">
                             <div className="grid grid-cols-2 gap-2">
                                 {[
-                                    { label: 'View Leads', href: '/admin/leads', icon: MessageSquare, bg: 'bg-blue-100 group-hover:bg-blue-200', hover: 'hover:bg-blue-50', color: 'text-blue-600' },
+                                    { label: 'View Leads', href: '/admin/leads', icon: MessageSquare, bg: 'bg-sky-100 group-hover:bg-sky-200', hover: 'hover:bg-sky-50', color: 'text-sky-600' },
                                     { label: 'Add Service', href: '/admin/services/create', icon: Plus, bg: 'bg-emerald-100 group-hover:bg-emerald-200', hover: 'hover:bg-emerald-50', color: 'text-emerald-600' },
                                     { label: 'Add Product', href: '/admin/products/create', icon: Package, bg: 'bg-violet-100 group-hover:bg-violet-200', hover: 'hover:bg-violet-50', color: 'text-violet-600' },
                                     { label: 'New Post', href: '/admin/blog/create', icon: FileText, bg: 'bg-pink-100 group-hover:bg-pink-200', hover: 'hover:bg-pink-50', color: 'text-pink-600' },
@@ -281,7 +281,7 @@ export default function Dashboard({ stats, recentLeads }: Props) {
                         className="flex items-center justify-between px-4 py-3 rounded-xl bg-white border border-gray-100 hover:bg-gray-50 transition-colors group"
                     >
                         <span className="text-sm font-medium text-[#0F172A]/80">Manage all services</span>
-                        <ChevronRight className="h-4 w-4 text-[#0F172A]/30 group-hover:text-[#2563EB] transition-colors" />
+                        <ChevronRight className="h-4 w-4 text-[#0F172A]/30 group-hover:text-[#0EA5E9] transition-colors" />
                     </Link>
                 </div>
             </div>

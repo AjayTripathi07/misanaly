@@ -12,21 +12,18 @@ interface BrandNameProps {
 }
 
 /**
- * Renders "NobelIQ Technologies" with "Nobel" and "IQ" in two different
- * colors. Font choice alone (e.g. switching to Plus Jakarta Sans) doesn't
- * fix the capital-I/lowercase-l ambiguity — in most sans-serif fonts,
- * including Jakarta Sans at bold weight, both are just straight vertical
- * strokes. Splitting "Nobel" and "IQ" into distinct colors (matching the
- * uploaded logo files) makes the word boundary obvious regardless of the
- * letterforms, which is what actually resolves the legibility issue.
+ * Renders "NobelCraft Technologies" matching the brand logo: "NobelCraft"
+ * inherits the surrounding text color (navy on light backgrounds, white on
+ * dark ones, via the caller's className — same as the logo mark's solid
+ * wordmark), while "Technologies" gets its own muted tone, matching the
+ * lighter grey weight used in the logo lockup.
  */
 export default function BrandName({ className, variant = 'onLight', short = false, accent = true }: BrandNameProps) {
-    const iqColor = variant === 'onDark' ? 'text-[#38BDF8]' : 'text-[#2563EB]';
-    const mutedColor = variant === 'onDark' ? 'text-white/60' : 'text-[#0F172A]/50';
+    const mutedColor = variant === 'onDark' ? 'text-white/60' : 'text-[#5B6472]';
 
     return (
         <span className={cn(className)}>
-            Nobel<span className={iqColor}>IQ</span>
+            NobelCraft
             {!short && (
                 accent ? (
                     <span className={cn('font-normal', mutedColor)}> Technologies</span>

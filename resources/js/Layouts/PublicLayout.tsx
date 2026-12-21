@@ -136,7 +136,7 @@ export default function PublicLayout({ children }: PublicLayoutProps) {
         <div className="min-h-screen flex flex-col bg-white">
             {/* ── ANNOUNCEMENT BAR ── */}
             {!barDismissed && !onStatement2BooksPage && (
-                <div className="relative bg-gradient-to-r from-[#2563EB] via-[#6D28D9] to-[#8B5CF6] text-white text-sm py-2 px-4 flex items-center justify-center gap-3 z-50">
+                <div className="relative bg-gradient-to-r from-[#0EA5E9] via-[#6D28D9] to-[#8B5CF6] text-white text-sm py-2 px-4 flex items-center justify-center gap-3 z-50">
                     <Rocket className="hidden sm:inline h-4 w-4 flex-shrink-0" />
                     <Link href="/products/statement2books" className="hover:underline underline-offset-2 font-medium text-center">
                         <strong>Statement2Books is here!</strong> Automate your Tally entries — Join waitlist for <strong>45 days free</strong> →
@@ -157,14 +157,14 @@ export default function PublicLayout({ children }: PublicLayoutProps) {
             >
                 {/* Scroll progress bar */}
                 <div
-                    className="absolute bottom-0 left-0 h-0.5 bg-gradient-to-r from-[#2563EB] via-[#10B981] to-[#F59E0B] transition-all duration-75 z-50"
+                    className="absolute bottom-0 left-0 h-0.5 bg-gradient-to-r from-[#0EA5E9] via-[#10B981] to-[#F59E0B] transition-all duration-75 z-50"
                     style={{ width: `${scrollProgress * 100}%` }}
                 />
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="flex items-center justify-between h-16">
                         {/* Logo */}
                         <Link href="/" className="flex items-center gap-1.5 flex-shrink-0">
-                            <img src="/images/branding/Icon-navbar.png" alt="NobelIQ Technologies" className="w-12 h-12 object-contain" />
+                            <img src="/images/branding/Icon-navbar.png" alt="NobelCraft Technologies" className="w-12 h-12 object-contain" />
                             <BrandName className="text-[#0F172A] font-bold text-lg leading-none" />
                         </Link>
 
@@ -205,7 +205,7 @@ export default function PublicLayout({ children }: PublicLayoutProps) {
                             <Link href="/get-quote" className="hidden sm:block">
                                 <Button
                                     size="sm"
-                                    className="bg-[#2563EB] hover:bg-[#1D4ED8] text-white rounded-full px-5 shadow-md shadow-blue-200"
+                                    className="bg-[#0EA5E9] hover:bg-[#0284C7] text-white rounded-full px-5 shadow-md shadow-sky-200"
                                 >
                                     Start Your Project
                                 </Button>
@@ -235,7 +235,7 @@ export default function PublicLayout({ children }: PublicLayoutProps) {
                                 onClick={() => setMobileOpen(false)}
                                 className="flex items-center gap-1.5"
                             >
-                                <img src="/images/branding/Icon-navbar.png" alt="NobelIQ Technologies" className="w-10 h-10 object-contain" />
+                                <img src="/images/branding/Icon-navbar.png" alt="NobelCraft Technologies" className="w-10 h-10 object-contain" />
                                 <BrandName className="text-[#0F172A] font-bold text-base" />
                             </Link>
                             <SheetClose className="rounded-sm opacity-70 hover:opacity-100 transition-opacity">
@@ -255,7 +255,7 @@ export default function PublicLayout({ children }: PublicLayoutProps) {
                                         'flex items-center justify-between px-3 py-3 text-sm font-medium rounded-lg transition-colors',
                                         link.isFavorite
                                             ? 'text-orange-600 font-semibold hover:bg-orange-50'
-                                            : 'text-[#0F172A] hover:text-[#2563EB] hover:bg-blue-50',
+                                            : 'text-[#0F172A] hover:text-[#0EA5E9] hover:bg-sky-50',
                                     )}
                                 >
                                     <span className="flex items-center gap-1.5">
@@ -269,12 +269,12 @@ export default function PublicLayout({ children }: PublicLayoutProps) {
                         {/* Mobile CTA */}
                         <div className="px-4 pb-6 pt-4 border-t">
                             <Link href="/get-quote" onClick={() => setMobileOpen(false)}>
-                                <Button className="w-full bg-[#2563EB] hover:bg-[#1D4ED8] text-white rounded-full">
+                                <Button className="w-full bg-[#0EA5E9] hover:bg-[#0284C7] text-white rounded-full">
                                     Start Your Project
                                 </Button>
                             </Link>
                             <p className="mt-3 text-center text-xs text-gray-400">
-                                info@nobeliq.in
+                                info@nobelcraft.in
                             </p>
                         </div>
                     </div>
@@ -291,7 +291,7 @@ export default function PublicLayout({ children }: PublicLayoutProps) {
                         {/* Company */}
                         <div className="lg:col-span-1">
                             <Link href="/" className="flex items-center gap-1.5 mb-4">
-                                <img src="/images/branding/Icon-navbar.png" alt="NobelIQ Technologies" className="w-12 h-12 object-contain" />
+                                <img src="/images/branding/Icon-navbar.png" alt="NobelCraft Technologies" className="w-12 h-12 object-contain" />
                                 <BrandName variant="onDark" className="text-white font-bold text-lg" />
                             </Link>
                             <p className="text-gray-400 text-sm leading-relaxed mb-5">
@@ -326,14 +326,14 @@ export default function PublicLayout({ children }: PublicLayoutProps) {
                                     <li key={link.href}>
                                         <Link
                                             href={link.href}
-                                            className="text-gray-400 hover:text-[#60A5FA] text-sm transition-colors"
+                                            className="text-gray-400 hover:text-[#38BDF8] text-sm transition-colors"
                                         >
                                             {link.label}
                                         </Link>
                                     </li>
                                 ))}
                                 <li>
-                                    <Link href="/contact" className="text-gray-400 hover:text-[#60A5FA] text-sm transition-colors">
+                                    <Link href="/contact" className="text-gray-400 hover:text-[#38BDF8] text-sm transition-colors">
                                         Contact Us
                                     </Link>
                                 </li>
@@ -350,7 +350,7 @@ export default function PublicLayout({ children }: PublicLayoutProps) {
                                     <li key={link.href}>
                                         <Link
                                             href={link.href}
-                                            className="text-gray-400 hover:text-[#60A5FA] text-sm transition-colors"
+                                            className="text-gray-400 hover:text-[#38BDF8] text-sm transition-colors"
                                         >
                                             {link.label}
                                         </Link>
@@ -366,19 +366,19 @@ export default function PublicLayout({ children }: PublicLayoutProps) {
                             </h3>
                             <ul className="space-y-3">
                                 <li className="flex items-start gap-3">
-                                    <Mail className="h-4 w-4 text-[#2563EB] mt-0.5 flex-shrink-0" />
-                                    <a href={`mailto:${siteSettings?.email || 'info@nobeliq.in'}`} className="text-gray-400 hover:text-[#60A5FA] text-sm transition-colors">
-                                        {siteSettings?.email || 'info@nobeliq.in'}
+                                    <Mail className="h-4 w-4 text-[#0EA5E9] mt-0.5 flex-shrink-0" />
+                                    <a href={`mailto:${siteSettings?.email || 'info@nobelcraft.in'}`} className="text-gray-400 hover:text-[#38BDF8] text-sm transition-colors">
+                                        {siteSettings?.email || 'info@nobelcraft.in'}
                                     </a>
                                 </li>
                                 <li className="flex items-start gap-3">
-                                    <Phone className="h-4 w-4 text-[#2563EB] mt-0.5 flex-shrink-0" />
-                                    <a href={`tel:${siteSettings?.phone || '+917697827926'}`} className="text-gray-400 hover:text-[#60A5FA] text-sm transition-colors">
+                                    <Phone className="h-4 w-4 text-[#0EA5E9] mt-0.5 flex-shrink-0" />
+                                    <a href={`tel:${siteSettings?.phone || '+917697827926'}`} className="text-gray-400 hover:text-[#38BDF8] text-sm transition-colors">
                                         {siteSettings?.phone || '+91-7697827926'}
                                     </a>
                                 </li>
                                 <li className="flex items-start gap-3">
-                                    <MapPin className="h-4 w-4 text-[#2563EB] mt-0.5 flex-shrink-0" />
+                                    <MapPin className="h-4 w-4 text-[#0EA5E9] mt-0.5 flex-shrink-0" />
                                     <span className="text-gray-400 text-sm">
                                         {siteSettings?.address || 'In front of Omkar Hotel, Gaushala Chowk, Satna, Madhya Pradesh 485001'}
                                     </span>

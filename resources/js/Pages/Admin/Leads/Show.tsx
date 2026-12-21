@@ -32,10 +32,10 @@ interface Props {
 }
 
 const statusColors: Record<string, string> = {
-    new: 'bg-blue-100 text-blue-700',
+    new: 'bg-sky-100 text-sky-700',
     contacted: 'bg-yellow-100 text-yellow-700',
     qualified: 'bg-purple-100 text-purple-700',
-    proposal: 'bg-indigo-100 text-indigo-700',
+    proposal: 'bg-sky-100 text-sky-700',
     won: 'bg-green-100 text-green-700',
     lost: 'bg-red-100 text-red-700',
 };
@@ -81,7 +81,7 @@ export default function Show({ lead }: Props) {
             {/* Back link */}
             <Link
                 href="/admin/leads"
-                className="inline-flex items-center gap-1 text-sm text-[#0F172A]/50 hover:text-[#2563EB] mb-6 transition-colors"
+                className="inline-flex items-center gap-1 text-sm text-[#0F172A]/50 hover:text-[#0EA5E9] mb-6 transition-colors"
             >
                 <ArrowLeft className="h-4 w-4" />
                 Back to Leads
@@ -92,7 +92,7 @@ export default function Show({ lead }: Props) {
                 <CardContent className="p-6">
                     <div className="flex items-start justify-between gap-4">
                         <div className="flex items-start gap-4">
-                            <div className="w-12 h-12 rounded-full bg-[#2563EB] flex items-center justify-center text-white text-lg font-bold flex-shrink-0">
+                            <div className="w-12 h-12 rounded-full bg-[#0EA5E9] flex items-center justify-center text-white text-lg font-bold flex-shrink-0">
                                 {lead.name.charAt(0).toUpperCase()}
                             </div>
                             <div>
@@ -153,14 +153,14 @@ export default function Show({ lead }: Props) {
                                     {lead.service ? (
                                         <Link
                                             href={`/admin/services/${lead.service.id}`}
-                                            className="text-[#2563EB] hover:underline"
+                                            className="text-[#0EA5E9] hover:underline"
                                         >
                                             {lead.service.name}
                                         </Link>
                                     ) : lead.product ? (
                                         <Link
                                             href={`/admin/products/${lead.product.id}`}
-                                            className="text-[#2563EB] hover:underline"
+                                            className="text-[#0EA5E9] hover:underline"
                                         >
                                             {lead.product.name}
                                         </Link>
@@ -229,7 +229,7 @@ export default function Show({ lead }: Props) {
                             </SelectContent>
                         </Select>
                         <Button
-                            className="mt-3 w-full bg-[#2563EB] hover:bg-[#1D4ED8] text-white"
+                            className="mt-3 w-full bg-[#0EA5E9] hover:bg-[#0284C7] text-white"
                             size="sm"
                             disabled={processing}
                             onClick={submitStatus}

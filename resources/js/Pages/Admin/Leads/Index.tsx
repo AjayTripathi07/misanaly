@@ -37,10 +37,10 @@ interface Props {
 }
 
 const statusColors: Record<string, string> = {
-    new: 'bg-blue-100 text-blue-700',
+    new: 'bg-sky-100 text-sky-700',
     contacted: 'bg-yellow-100 text-yellow-700',
     qualified: 'bg-purple-100 text-purple-700',
-    proposal: 'bg-indigo-100 text-indigo-700',
+    proposal: 'bg-sky-100 text-sky-700',
     won: 'bg-green-100 text-green-700',
     lost: 'bg-red-100 text-red-700',
 };
@@ -252,7 +252,7 @@ export default function Index({ leads, filters }: Props) {
                                         onClick={() => link.url && router.get(link.url)}
                                         className={`px-2.5 py-1 rounded text-xs font-medium transition-colors
                                             ${link.active
-                                                ? 'bg-[#2563EB] text-white'
+                                                ? 'bg-[#0EA5E9] text-white'
                                                 : link.url
                                                     ? 'bg-white border border-gray-200 text-[#0F172A]/70 hover:bg-[#F8FAFC]'
                                                     : 'bg-white border border-gray-100 text-[#0F172A]/30 cursor-not-allowed'

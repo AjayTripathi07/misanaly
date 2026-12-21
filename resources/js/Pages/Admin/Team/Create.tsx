@@ -121,7 +121,7 @@ export default function TeamCreate() {
                     </div>
 
                     <div className="flex items-center gap-3 pt-2">
-                        <Button type="submit" disabled={processing} className="bg-[#2563EB] hover:bg-[#1d4ed8] text-white">
+                        <Button type="submit" disabled={processing} className="bg-[#0EA5E9] hover:bg-[#1d4ed8] text-white">
                             {processing ? 'Saving…' : 'Add Member'}
                         </Button>
                         <Link href={route('admin.team.index')}>

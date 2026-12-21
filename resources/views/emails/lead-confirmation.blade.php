@@ -19,18 +19,18 @@ Our team has reviewed your message and will be in touch shortly with the informa
 3. We schedule a call or demo at your convenience
 @endcomponent
 
-In the meantime, you can explore our services and products at [misanaly.in]({{ config('app.url') }}).
+In the meantime, you can explore our services and products at [nobelcraft.in]({{ config('app.url') }}).
 
-If you have any urgent questions, feel free to reply to this email or reach us at **info@nobeliq.in**.
+If you have any urgent questions, feel free to reply to this email or reach us at **info@nobelcraft.in**.
 
 @component('mail::button', ['url' => config('app.url'), 'color' => 'blue'])
-Visit NobelIQ Technologies
+Visit NobelCraft Technologies
 @endcomponent
 
 Warm regards,
-**<span style="font-family: Georgia, 'Times New Roman', serif;">NobelIQ Technologies</span> Team**
+**<span style="font-family: Georgia, 'Times New Roman', serif;">NobelCraft Technologies</span> Team**
 
 ---
 
-*You received this email because you submitted an enquiry on misanaly.in. If this wasn't you, please ignore this email.*
+*You received this email because you submitted an enquiry on nobelcraft.in. If this wasn't you, please ignore this email.*
 @endcomponent

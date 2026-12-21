@@ -39,7 +39,7 @@ const stagger = {
 };
 
 const SERVICE_COLORS = [
-    { soft: 'bg-blue-500/10', text: 'text-[#2563EB]', border: 'hover:border-blue-500/40', grad: 'from-blue-400 to-blue-600', shadow: 'shadow-blue-500/25', glow: 'bg-blue-500/10', pillHover: 'group-hover:border-blue-500/40 group-hover:text-[#2563EB]' },
+    { soft: 'bg-sky-500/10', text: 'text-[#0EA5E9]', border: 'hover:border-sky-500/40', grad: 'from-sky-400 to-sky-600', shadow: 'shadow-sky-500/25', glow: 'bg-sky-500/10', pillHover: 'group-hover:border-sky-500/40 group-hover:text-[#0EA5E9]' },
     { soft: 'bg-teal-500/10', text: 'text-[#0D9488]', border: 'hover:border-teal-500/40', grad: 'from-teal-400 to-teal-600', shadow: 'shadow-teal-500/25', glow: 'bg-teal-500/10', pillHover: 'group-hover:border-teal-500/40 group-hover:text-[#0D9488]' },
     { soft: 'bg-violet-500/10', text: 'text-[#7C3AED]', border: 'hover:border-violet-500/40', grad: 'from-violet-400 to-violet-600', shadow: 'shadow-violet-500/25', glow: 'bg-violet-500/10', pillHover: 'group-hover:border-violet-500/40 group-hover:text-[#7C3AED]' },
     { soft: 'bg-amber-500/10', text: 'text-[#D97706]', border: 'hover:border-amber-500/40', grad: 'from-amber-400 to-amber-600', shadow: 'shadow-amber-500/25', glow: 'bg-amber-500/10', pillHover: 'group-hover:border-amber-500/40 group-hover:text-[#D97706]' },
@@ -100,7 +100,7 @@ export default function Index({ services }: Props) {
                                                     <ServiceIcon name={service.icon} className="h-7 w-7 text-white" />
                                                 </motion.div>
 
-                                                <h3 className="font-extrabold text-[#0F172A] text-lg group-hover:text-[#2563EB] transition-colors mb-1.5">
+                                                <h3 className="font-extrabold text-[#0F172A] text-lg group-hover:text-[#0EA5E9] transition-colors mb-1.5">
                                                     {service.name}
                                                 </h3>
 
@@ -142,13 +142,13 @@ export default function Index({ services }: Props) {
 
                 {/* Section transition divider */}
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div className="h-1 w-24 mx-auto mt-14 rounded-full bg-gradient-to-r from-blue-400 via-violet-400 to-amber-400 opacity-60" />
+                    <div className="h-1 w-24 mx-auto mt-14 rounded-full bg-gradient-to-r from-sky-400 via-violet-400 to-amber-400 opacity-60" />
                 </div>
             </section>
 
             {/* Bottom CTA — premium dark gradient with pattern */}
             <section
-                className="py-24 bg-gradient-to-br from-[#1E3A8A] via-[#2563EB] to-[#3B82F6] text-white text-center overflow-hidden relative"
+                className="py-24 bg-gradient-to-br from-[#0B2A4D] via-[#0EA5E9] to-[#0EA5E9] text-white text-center overflow-hidden relative"
                 ref={ctaRef}
             >
                 <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(255,255,255,0.08)_0%,transparent_60%)] pointer-events-none" />
@@ -179,7 +179,7 @@ export default function Index({ services }: Props) {
                     <div className="flex flex-col sm:flex-row gap-4 justify-center">
                         <Link href="/get-quote">
                             <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.97 }} transition={{ type: 'spring', stiffness: 300, damping: 20 }}>
-                                <Button size="lg" className="bg-white text-[#2563EB] hover:bg-gray-50 rounded-full px-10 shadow-xl shadow-blue-950/30 font-bold text-base">
+                                <Button size="lg" className="bg-white text-[#0EA5E9] hover:bg-gray-50 rounded-full px-10 shadow-xl shadow-sky-950/30 font-bold text-base">
                                     Start Your Project <ArrowRight className="ml-2 h-5 w-5" />
                                 </Button>
                             </motion.div>

@@ -154,7 +154,7 @@ export default function TestimonialsCreate({ services, products }: Props) {
                                 id="service_id"
                                 value={data.service_id}
                                 onChange={(e) => setData('service_id', e.target.value)}
-                                className="w-full px-3 py-2 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
+                                className="w-full px-3 py-2 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-sky-500"
                             >
                                 <option value="">— None —</option>
                                 {services.map((s) => (
@@ -169,7 +169,7 @@ export default function TestimonialsCreate({ services, products }: Props) {
                                 id="product_id"
                                 value={data.product_id}
                                 onChange={(e) => setData('product_id', e.target.value)}
-                                className="w-full px-3 py-2 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
+                                className="w-full px-3 py-2 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-sky-500"
                             >
                                 <option value="">— None —</option>
                                 {products.map((p) => (
@@ -181,7 +181,7 @@ export default function TestimonialsCreate({ services, products }: Props) {
                     </div>
 
                     <div className="flex items-center gap-3 pt-2">
-                        <Button type="submit" disabled={processing} className="bg-[#2563EB] hover:bg-[#1d4ed8] text-white">
+                        <Button type="submit" disabled={processing} className="bg-[#0EA5E9] hover:bg-[#1d4ed8] text-white">
                             {processing ? 'Saving…' : 'Add Testimonial'}
                         </Button>
                         <Link href={route('admin.testimonials.index')}>

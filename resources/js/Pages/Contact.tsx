@@ -47,7 +47,7 @@ export default function Contact({ faqs }: Props) {
         <PublicLayout>
             <SeoHead
                 title="Contact Us"
-                description="Get in touch with NobelIQ Technologies for your IT service needs or product inquiries. We respond within 24 hours."
+                description="Get in touch with NobelCraft Technologies for your IT service needs or product inquiries. We respond within 24 hours."
             />
 
             {/* Hero */}
@@ -73,34 +73,34 @@ export default function Contact({ faqs }: Props) {
 
                         {/* Email */}
                         <div className="flex items-start gap-4 p-4 bg-white rounded-xl border border-gray-100 mb-4">
-                            <div className="w-10 h-10 rounded-lg bg-[#2563EB]/10 flex items-center justify-center flex-shrink-0">
-                                <Mail className="h-5 w-5 text-[#2563EB]" />
+                            <div className="w-10 h-10 rounded-lg bg-[#0EA5E9]/10 flex items-center justify-center flex-shrink-0">
+                                <Mail className="h-5 w-5 text-[#0EA5E9]" />
                             </div>
                             <div>
                                 <p className="text-xs text-[#0F172A]/50 font-medium mb-1">Email</p>
                                 <a
-                                    href="mailto:info@nobeliq.in"
-                                    className="block text-[#0F172A] text-sm hover:text-[#2563EB] transition-colors"
+                                    href="mailto:info@nobelcraft.in"
+                                    className="block text-[#0F172A] text-sm hover:text-[#0EA5E9] transition-colors"
                                 >
-                                    info@nobeliq.in
+                                    info@nobelcraft.in
                                 </a>
                                 <a
-                                    href="mailto:sales@nobeliq.in"
-                                    className="block text-[#0F172A] text-sm hover:text-[#2563EB] transition-colors"
+                                    href="mailto:sales@nobelcraft.in"
+                                    className="block text-[#0F172A] text-sm hover:text-[#0EA5E9] transition-colors"
                                 >
-                                    sales@nobeliq.in
+                                    sales@nobelcraft.in
                                 </a>
                             </div>
                         </div>
 
                         {/* Phone */}
                         <div className="flex items-start gap-4 p-4 bg-white rounded-xl border border-gray-100 mb-4">
-                            <div className="w-10 h-10 rounded-lg bg-[#2563EB]/10 flex items-center justify-center flex-shrink-0">
-                                <Phone className="h-5 w-5 text-[#2563EB]" />
+                            <div className="w-10 h-10 rounded-lg bg-[#0EA5E9]/10 flex items-center justify-center flex-shrink-0">
+                                <Phone className="h-5 w-5 text-[#0EA5E9]" />
                             </div>
                             <div>
                                 <p className="text-xs text-[#0F172A]/50 font-medium mb-1">Phone</p>
-                                <a href="tel:+917697827926" className="text-[#0F172A] text-sm hover:text-[#2563EB] transition-colors">
+                                <a href="tel:+917697827926" className="text-[#0F172A] text-sm hover:text-[#0EA5E9] transition-colors">
                                     +91-7697827926
                                 </a>
                             </div>
@@ -108,8 +108,8 @@ export default function Contact({ faqs }: Props) {
 
                         {/* Location */}
                         <div className="flex items-start gap-4 p-4 bg-white rounded-xl border border-gray-100 mb-4">
-                            <div className="w-10 h-10 rounded-lg bg-[#2563EB]/10 flex items-center justify-center flex-shrink-0">
-                                <MapPin className="h-5 w-5 text-[#2563EB]" />
+                            <div className="w-10 h-10 rounded-lg bg-[#0EA5E9]/10 flex items-center justify-center flex-shrink-0">
+                                <MapPin className="h-5 w-5 text-[#0EA5E9]" />
                             </div>
                             <div>
                                 <p className="text-xs text-[#0F172A]/50 font-medium mb-1">Location</p>
@@ -217,7 +217,7 @@ export default function Contact({ faqs }: Props) {
 
                             <Button
                                 type="submit"
-                                className="w-full bg-[#2563EB] hover:bg-[#1D4ED8] text-white"
+                                className="w-full bg-[#0EA5E9] hover:bg-[#0284C7] text-white"
                                 disabled={processing}
                             >
                                 <Send className="h-4 w-4 mr-2" />
@@ -233,7 +233,7 @@ export default function Contact({ faqs }: Props) {
                 <section className="bg-white py-20">
                     <div className="max-w-3xl mx-auto px-4">
                         <div className="text-center mb-12">
-                            <Badge variant="secondary" className="mb-3 bg-blue-50 text-[#2563EB] border-0 text-xs font-semibold uppercase tracking-wider px-4 py-1.5">
+                            <Badge variant="secondary" className="mb-3 bg-sky-50 text-[#0EA5E9] border-0 text-xs font-semibold uppercase tracking-wider px-4 py-1.5">
                                 FAQ
                             </Badge>
                             <h2 className="text-3xl sm:text-4xl font-bold text-[#0F172A] tracking-tight">
@@ -246,7 +246,7 @@ export default function Contact({ faqs }: Props) {
                                 <div key={faq.id} className="border border-gray-100 rounded-xl overflow-hidden">
                                     <button
                                         onClick={() => setOpenFaq(openFaq === faq.id ? null : faq.id)}
-                                        className="w-full flex items-center justify-between px-6 py-4 text-left bg-[#F8FAFC] hover:bg-blue-50 transition-colors"
+                                        className="w-full flex items-center justify-between px-6 py-4 text-left bg-[#F8FAFC] hover:bg-sky-50 transition-colors"
                                     >
                                         <span className="font-semibold text-[#0F172A]">{faq.question}</span>
                                         <motion.div animate={{ rotate: openFaq === faq.id ? 180 : 0 }} transition={{ duration: 0.25 }}>

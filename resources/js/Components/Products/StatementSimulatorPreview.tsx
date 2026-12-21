@@ -56,7 +56,7 @@ export default function StatementSimulatorPreview({ variant = 'default' }: State
                         scale: prefersReduced ? 1 : [1, 1.08, 1],
                     }}
                     transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut' }}
-                    className="absolute -inset-6 -z-10 rounded-[2rem] bg-gradient-to-br from-[#2563EB]/40 via-[#38BDF8]/30 to-[#2563EB]/40 blur-3xl"
+                    className="absolute -inset-6 -z-10 rounded-[2rem] bg-gradient-to-br from-[#0EA5E9]/40 via-[#38BDF8]/30 to-[#0EA5E9]/40 blur-3xl"
                 />
             )}
 
@@ -67,13 +67,13 @@ export default function StatementSimulatorPreview({ variant = 'default' }: State
                 className="absolute -top-5 -right-4 z-20 bg-white text-[#0F172A] text-xs font-semibold rounded-full px-4 py-2 shadow-xl flex items-center gap-1.5"
             >
                 {isCompact && <span aria-hidden className="absolute -inset-3 -z-10 rounded-full bg-[#38BDF8]/50 blur-lg" />}
-                ⏱ Time Saved · <span className="font-mono text-[#2563EB]">3 hrs/day</span>
+                ⏱ Time Saved · <span className="font-mono text-[#0EA5E9]">3 hrs/day</span>
             </motion.div>
 
             <div
                 className={
                     isCompact
-                        ? 'relative z-10 rounded-2xl bg-gradient-to-br from-[#2563EB] to-[#38BDF8] p-px shadow-2xl shadow-blue-900/50'
+                        ? 'relative z-10 rounded-2xl bg-gradient-to-br from-[#0EA5E9] to-[#38BDF8] p-px shadow-2xl shadow-sky-900/50'
                         : 'relative z-10'
                 }
             >
@@ -81,7 +81,7 @@ export default function StatementSimulatorPreview({ variant = 'default' }: State
                     className={
                         isCompact
                             ? 'min-h-[300px] flex flex-col rounded-[15px] bg-[#0D1117]/80 backdrop-blur-xl overflow-hidden'
-                            : 'rounded-2xl border border-blue-500/40 shadow-2xl shadow-blue-900/50 overflow-hidden bg-[#0D1117] min-h-[300px] flex flex-col'
+                            : 'rounded-2xl border border-sky-500/40 shadow-2xl shadow-sky-900/50 overflow-hidden bg-[#0D1117] min-h-[300px] flex flex-col'
                     }
                 >
                     {/* Title bar */}
@@ -102,13 +102,13 @@ export default function StatementSimulatorPreview({ variant = 'default' }: State
                                             transition={{ duration: 1.2, repeat: Infinity, ease: 'easeInOut' }}
                                             className="mx-auto mb-3 w-fit"
                                         >
-                                            <Upload className="h-8 w-8 text-blue-400" />
+                                            <Upload className="h-8 w-8 text-sky-400" />
                                         </motion.div>
                                         <p className="text-white text-sm font-medium">Uploading bank statement…</p>
                                         <p className="text-gray-500 text-xs mt-1 font-mono">HDFC_Statement_Jul26.pdf</p>
                                         <div className="h-1 mt-3 bg-white/10 rounded-full overflow-hidden">
                                             <motion.div
-                                                className="h-full bg-gradient-to-r from-[#2563EB] to-[#38BDF8] rounded-full"
+                                                className="h-full bg-gradient-to-r from-[#0EA5E9] to-[#38BDF8] rounded-full"
                                                 initial={{ width: '0%' }}
                                                 animate={{ width: prefersReduced ? '60%' : '100%' }}
                                                 transition={{ duration: 2, ease: 'easeInOut' }}
@@ -119,7 +119,7 @@ export default function StatementSimulatorPreview({ variant = 'default' }: State
 
                                 {step === 'extracting' && (
                                     <motion.div key="c-extracting" {...variants} transition={{ duration: 0.35 }} className="text-center">
-                                        <Sparkles className="h-8 w-8 text-blue-400 mx-auto mb-3 animate-pulse" />
+                                        <Sparkles className="h-8 w-8 text-sky-400 mx-auto mb-3 animate-pulse" />
                                         <p className="text-white text-sm font-medium">Extracting transactions…</p>
                                         <p className="text-gray-500 text-xs mt-1 font-mono">2 entries mapped to ledgers</p>
                                     </motion.div>
@@ -149,7 +149,7 @@ export default function StatementSimulatorPreview({ variant = 'default' }: State
                             <AnimatePresence mode="wait">
                                 {step === 'upload' && (
                                     <motion.div key="upload" {...variants} transition={{ duration: 0.35 }} className="text-center">
-                                        <Upload className="h-8 w-8 text-blue-400 mx-auto mb-3" />
+                                        <Upload className="h-8 w-8 text-sky-400 mx-auto mb-3" />
                                         <p className="text-white text-sm font-medium">Uploading bank statement…</p>
                                         <p className="text-gray-500 text-xs mt-1 font-mono">HDFC_Statement_Jul26.pdf</p>
                                     </motion.div>
@@ -158,12 +158,12 @@ export default function StatementSimulatorPreview({ variant = 'default' }: State
                                 {step === 'processing' && (
                                     <motion.div key="processing" {...variants} transition={{ duration: 0.35 }}>
                                         <div className="flex items-center gap-2 mb-4 justify-center">
-                                            <Sparkles className="h-5 w-5 text-blue-400 animate-pulse" />
+                                            <Sparkles className="h-5 w-5 text-sky-400 animate-pulse" />
                                             <span className="text-white text-sm font-medium">AI processing transactions…</span>
                                         </div>
                                         <div className="h-1.5 bg-white/10 rounded-full overflow-hidden">
                                             <motion.div
-                                                className="h-full bg-gradient-to-r from-blue-500 to-cyan-400 rounded-full"
+                                                className="h-full bg-gradient-to-r from-sky-500 to-cyan-400 rounded-full"
                                                 initial={{ width: '10%' }}
                                                 animate={{ width: '90%' }}
                                                 transition={{ duration: 1.8, ease: 'easeInOut' }}
@@ -185,7 +185,7 @@ export default function StatementSimulatorPreview({ variant = 'default' }: State
                                                 <div key={i} className="bg-white/5 border border-white/10 rounded-lg px-3 py-2">
                                                     <p className="text-white text-xs truncate">{row.description}</p>
                                                     <div className="flex items-center justify-between mt-1">
-                                                        <span className="text-blue-300 text-[11px]">{row.ledger}</span>
+                                                        <span className="text-sky-300 text-[11px]">{row.ledger}</span>
                                                         <span className="text-white text-xs font-mono font-semibold">{row.amount}</span>
                                                     </div>
                                                 </div>

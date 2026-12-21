@@ -142,12 +142,12 @@ export default function CoverImageInput({
                             onDrop={handleDrop}
                             onClick={() => inputRef.current?.click()}
                             className={`flex flex-col items-center justify-center gap-2 border-2 border-dashed rounded-xl py-8 px-4 cursor-pointer transition-colors ${
-                                dragActive ? 'border-[#2563EB] bg-blue-50' : 'border-gray-200 hover:border-gray-300 bg-gray-50/50'
+                                dragActive ? 'border-[#0EA5E9] bg-sky-50' : 'border-gray-200 hover:border-gray-300 bg-gray-50/50'
                             }`}
                         >
                             <Upload className="h-6 w-6 text-[#0F172A]/30" />
                             <p className="text-sm text-[#0F172A]/70 text-center">
-                                <span className="text-[#2563EB] font-medium">Click to upload</span> or drag and drop
+                                <span className="text-[#0EA5E9] font-medium">Click to upload</span> or drag and drop
                             </p>
                             <p className="text-xs text-[#0F172A]/40">{ACCEPTED_HINT}</p>
                         </div>
@@ -163,7 +163,7 @@ export default function CoverImageInput({
                         <div className="mt-2">
                             <div className="h-1.5 bg-gray-100 rounded-full overflow-hidden">
                                 <div
-                                    className="h-full bg-[#2563EB] transition-all"
+                                    className="h-full bg-[#0EA5E9] transition-all"
                                     style={{ width: `${progressPercentage}%` }}
                                 />
                             </div>

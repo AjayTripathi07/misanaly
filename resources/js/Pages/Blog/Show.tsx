@@ -38,7 +38,7 @@ function estimateReadTime(body: string): string {
 
 function RelatedCard({ post }: { post: BlogPost }) {
     return (
-        <Card className="group h-full flex flex-col overflow-hidden border border-gray-100 hover:border-blue-200 hover:shadow-lg hover:shadow-blue-50/50 transition-all duration-300 rounded-2xl">
+        <Card className="group h-full flex flex-col overflow-hidden border border-gray-100 hover:border-sky-200 hover:shadow-lg hover:shadow-sky-50/50 transition-all duration-300 rounded-2xl">
             {post.cover_image ? (
                 <div className="h-44 overflow-hidden">
                     <img
@@ -48,23 +48,23 @@ function RelatedCard({ post }: { post: BlogPost }) {
                     />
                 </div>
             ) : (
-                <div className="h-44 bg-gradient-to-br from-blue-50 to-indigo-100 flex items-center justify-center">
-                    <CalendarDays className="h-8 w-8 text-blue-200" />
+                <div className="h-44 bg-gradient-to-br from-sky-50 to-sky-100 flex items-center justify-center">
+                    <CalendarDays className="h-8 w-8 text-sky-200" />
                 </div>
             )}
             <CardContent className="flex flex-col flex-1 p-5">
                 {post.category && (
-                    <Badge className="mb-2 w-fit bg-blue-50 text-[#2563EB] border border-blue-100 text-xs rounded-full">
+                    <Badge className="mb-2 w-fit bg-sky-50 text-[#0EA5E9] border border-sky-100 text-xs rounded-full">
                         {post.category.name}
                     </Badge>
                 )}
-                <h3 className="font-bold text-[#0F172A] text-base leading-snug mb-2 group-hover:text-[#2563EB] transition-colors line-clamp-2 flex-1">
+                <h3 className="font-bold text-[#0F172A] text-base leading-snug mb-2 group-hover:text-[#0EA5E9] transition-colors line-clamp-2 flex-1">
                     <Link href={`/blog/${post.slug}`}>{post.title}</Link>
                 </h3>
                 <p className="text-sm text-[#0F172A]/55 line-clamp-2 mb-4">{post.excerpt}</p>
                 <Link
                     href={`/blog/${post.slug}`}
-                    className="text-xs font-semibold text-[#2563EB] hover:underline flex items-center gap-1 mt-auto"
+                    className="text-xs font-semibold text-[#0EA5E9] hover:underline flex items-center gap-1 mt-auto"
                 >
                     Read Article <ChevronRight className="h-3 w-3" />
                 </Link>
@@ -106,12 +106,12 @@ export default function BlogShow({ post, related }: Props) {
                     dateModified: post.published_at,
                     author: {
                         '@type': 'Person',
-                        name: post.author?.name ?? 'NobelIQ Technologies',
+                        name: post.author?.name ?? 'NobelCraft Technologies',
                     },
                     publisher: {
                         '@type': 'Organization',
-                        name: 'NobelIQ Technologies',
-                        url: 'https://misanaly.in',
+                        name: 'NobelCraft Technologies',
+                        url: 'https://nobelcraft.in',
                     },
                     ...(post.cover_image ? { image: post.cover_image } : {}),
                 })}</script>
@@ -145,7 +145,7 @@ export default function BlogShow({ post, related }: Props) {
                             transition={{ duration: 0.5, delay: 0.1 }}
                             className="mb-4"
                         >
-                            <Badge className="bg-[#2563EB]/20 text-blue-300 border border-blue-700/30 rounded-full text-xs px-3 py-1">
+                            <Badge className="bg-[#0EA5E9]/20 text-sky-300 border border-sky-700/30 rounded-full text-xs px-3 py-1">
                                 {post.category.name}
                             </Badge>
                         </motion.div>
@@ -170,7 +170,7 @@ export default function BlogShow({ post, related }: Props) {
                     >
                         {/* Author */}
                         <div className="flex items-center gap-2">
-                            <div className="w-7 h-7 rounded-full bg-[#2563EB] flex items-center justify-center text-white text-xs font-bold">
+                            <div className="w-7 h-7 rounded-full bg-[#0EA5E9] flex items-center justify-center text-white text-xs font-bold">
                                 {post.author?.name?.charAt(0) ?? 'M'}
                             </div>
                             <span className="text-white/70">{post.author?.name ?? <BrandName variant="onDark" accent={false} className="text-inherit" />}</span>
@@ -206,8 +206,8 @@ export default function BlogShow({ post, related }: Props) {
                 </div>
             ) : (
                 <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 -mt-2">
-                    <div className="h-64 bg-gradient-to-br from-blue-50 to-indigo-100 rounded-2xl flex items-center justify-center shadow-xl shadow-blue-100/50">
-                        <CalendarDays className="h-14 w-14 text-blue-200" />
+                    <div className="h-64 bg-gradient-to-br from-sky-50 to-sky-100 rounded-2xl flex items-center justify-center shadow-xl shadow-sky-100/50">
+                        <CalendarDays className="h-14 w-14 text-sky-200" />
                     </div>
                 </div>
             )}
@@ -222,14 +222,14 @@ export default function BlogShow({ post, related }: Props) {
                         transition={{ duration: 0.6 }}
                     >
                         <div
-                            className="[&_h2]:text-2xl [&_h2]:font-bold [&_h2]:text-[#0F172A] [&_h2]:mt-10 [&_h2]:mb-4 [&_h3]:text-xl [&_h3]:font-bold [&_h3]:text-[#0F172A] [&_h3]:mt-8 [&_h3]:mb-3 [&_h4]:text-lg [&_h4]:font-semibold [&_h4]:text-[#0F172A] [&_h4]:mt-6 [&_h4]:mb-2 [&_p]:text-[#0F172A]/70 [&_p]:text-lg [&_p]:leading-relaxed [&_p]:mb-5 [&_ul]:list-disc [&_ul]:pl-6 [&_ul]:mb-5 [&_ol]:list-decimal [&_ol]:pl-6 [&_ol]:mb-5 [&_li]:text-[#0F172A]/70 [&_li]:text-base [&_li]:leading-relaxed [&_li]:mb-1.5 [&_blockquote]:border-l-4 [&_blockquote]:border-[#2563EB] [&_blockquote]:pl-5 [&_blockquote]:py-2 [&_blockquote]:italic [&_blockquote]:text-[#0F172A]/60 [&_blockquote]:my-6 [&_a]:text-[#2563EB] [&_a]:underline [&_a]:underline-offset-2 [&_a:hover]:text-[#1D4ED8] [&_hr]:my-8 [&_hr]:border-gray-200 [&_strong]:text-[#0F172A] [&_strong]:font-semibold [&_code]:bg-gray-100 [&_code]:text-[#0F172A] [&_code]:px-1.5 [&_code]:py-0.5 [&_code]:rounded [&_code]:text-sm [&_pre]:bg-gray-900 [&_pre]:text-gray-100 [&_pre]:p-4 [&_pre]:rounded-xl [&_pre]:overflow-x-auto [&_pre]:my-6 [&_img]:rounded-xl [&_img]:my-6 [&_img]:max-w-full"
+                            className="[&_h2]:text-2xl [&_h2]:font-bold [&_h2]:text-[#0F172A] [&_h2]:mt-10 [&_h2]:mb-4 [&_h3]:text-xl [&_h3]:font-bold [&_h3]:text-[#0F172A] [&_h3]:mt-8 [&_h3]:mb-3 [&_h4]:text-lg [&_h4]:font-semibold [&_h4]:text-[#0F172A] [&_h4]:mt-6 [&_h4]:mb-2 [&_p]:text-[#0F172A]/70 [&_p]:text-lg [&_p]:leading-relaxed [&_p]:mb-5 [&_ul]:list-disc [&_ul]:pl-6 [&_ul]:mb-5 [&_ol]:list-decimal [&_ol]:pl-6 [&_ol]:mb-5 [&_li]:text-[#0F172A]/70 [&_li]:text-base [&_li]:leading-relaxed [&_li]:mb-1.5 [&_blockquote]:border-l-4 [&_blockquote]:border-[#0EA5E9] [&_blockquote]:pl-5 [&_blockquote]:py-2 [&_blockquote]:italic [&_blockquote]:text-[#0F172A]/60 [&_blockquote]:my-6 [&_a]:text-[#0EA5E9] [&_a]:underline [&_a]:underline-offset-2 [&_a:hover]:text-[#0284C7] [&_hr]:my-8 [&_hr]:border-gray-200 [&_strong]:text-[#0F172A] [&_strong]:font-semibold [&_code]:bg-gray-100 [&_code]:text-[#0F172A] [&_code]:px-1.5 [&_code]:py-0.5 [&_code]:rounded [&_code]:text-sm [&_pre]:bg-gray-900 [&_pre]:text-gray-100 [&_pre]:p-4 [&_pre]:rounded-xl [&_pre]:overflow-x-auto [&_pre]:my-6 [&_img]:rounded-xl [&_img]:my-6 [&_img]:max-w-full"
                             dangerouslySetInnerHTML={{ __html: post.body }}
                         />
                     </motion.article>
 
                     {/* ── AUTHOR BIO CARD ── */}
                     <div className="mt-14 p-6 bg-white border border-gray-100 rounded-2xl flex items-start gap-4 shadow-sm">
-                        <div className="w-12 h-12 rounded-full bg-[#2563EB] flex items-center justify-center text-white text-lg font-bold flex-shrink-0">
+                        <div className="w-12 h-12 rounded-full bg-[#0EA5E9] flex items-center justify-center text-white text-lg font-bold flex-shrink-0">
                             {post.author?.name?.charAt(0) ?? 'M'}
                         </div>
                         <div>
@@ -263,7 +263,7 @@ export default function BlogShow({ post, related }: Props) {
                             </a>
                             <button
                                 onClick={handleCopyLink}
-                                className="inline-flex items-center gap-2 px-4 py-2 rounded-lg border border-gray-200 text-sm text-[#0F172A]/70 hover:border-[#2563EB] hover:text-[#2563EB] hover:bg-blue-50 transition-colors"
+                                className="inline-flex items-center gap-2 px-4 py-2 rounded-lg border border-gray-200 text-sm text-[#0F172A]/70 hover:border-[#0EA5E9] hover:text-[#0EA5E9] hover:bg-sky-50 transition-colors"
                             >
                                 {copied ? (
                                     <>
@@ -297,18 +297,18 @@ export default function BlogShow({ post, related }: Props) {
             )}
 
             {/* ── BOTTOM CTA ── */}
-            <section className="bg-[#2563EB] py-16">
+            <section className="bg-[#0EA5E9] py-16">
                 <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
                     <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">
                         Need help with technology for your business?
                     </h2>
-                    <p className="text-blue-100 mb-8 text-base leading-relaxed">
+                    <p className="text-sky-100 mb-8 text-base leading-relaxed">
                         Let's discuss how <BrandName accent={false} variant="onDark" className="text-inherit" /> can streamline your operations with custom software and automation.
                     </p>
                     <Link href="/get-quote">
                         <Button
                             size="lg"
-                            className="bg-white text-[#2563EB] hover:bg-blue-50 rounded-full px-8 font-semibold shadow-lg shadow-blue-900/20 transition-all duration-200"
+                            className="bg-white text-[#0EA5E9] hover:bg-sky-50 rounded-full px-8 font-semibold shadow-lg shadow-sky-900/20 transition-all duration-200"
                         >
                             Start Your Project
                         </Button>

@@ -220,7 +220,7 @@ export default function GetQuote({ services }: Props) {
 
                             <Button
                                 type="submit"
-                                className="w-full bg-[#2563EB] hover:bg-[#1D4ED8] text-white"
+                                className="w-full bg-[#0EA5E9] hover:bg-[#0284C7] text-white"
                                 disabled={processing}
                             >
                                 Request a Quote

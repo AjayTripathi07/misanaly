@@ -91,7 +91,7 @@ export default function AdminBlogIndex({ posts, categories, filters }: Props) {
 
                     {/* New post button */}
                     <Link href="/admin/blog/create">
-                        <Button className="bg-[#2563EB] text-white hover:bg-[#1D4ED8] flex items-center gap-2">
+                        <Button className="bg-[#0EA5E9] text-white hover:bg-[#0284C7] flex items-center gap-2">
                             <Plus className="h-4 w-4" />
                             New Post
                         </Button>
@@ -112,7 +112,7 @@ export default function AdminBlogIndex({ posts, categories, filters }: Props) {
                             {filters.status ? `No ${filters.status} posts yet.` : 'Start writing your first blog post.'}
                         </p>
                         <Link href="/admin/blog/create">
-                            <Button size="sm" className="bg-[#2563EB] text-white hover:bg-[#1D4ED8]">
+                            <Button size="sm" className="bg-[#0EA5E9] text-white hover:bg-[#0284C7]">
                                 <Plus className="h-4 w-4 mr-1.5" />
                                 New Post
                             </Button>
@@ -146,8 +146,8 @@ export default function AdminBlogIndex({ posts, categories, filters }: Props) {
                                                         className="w-10 h-7 object-cover rounded-md"
                                                     />
                                                 ) : (
-                                                    <div className="w-10 h-7 rounded-md bg-gradient-to-br from-blue-50 to-indigo-100 flex items-center justify-center">
-                                                        <FileText className="h-3.5 w-3.5 text-blue-300" />
+                                                    <div className="w-10 h-7 rounded-md bg-gradient-to-br from-sky-50 to-sky-100 flex items-center justify-center">
+                                                        <FileText className="h-3.5 w-3.5 text-sky-300" />
                                                     </div>
                                                 )}
                                             </td>
@@ -163,7 +163,7 @@ export default function AdminBlogIndex({ posts, categories, filters }: Props) {
                                             {/* Category */}
                                             <td className="px-5 py-3.5">
                                                 {post.category ? (
-                                                    <Badge className="bg-blue-50 text-[#2563EB] border border-blue-100 text-xs rounded-full font-normal">
+                                                    <Badge className="bg-sky-50 text-[#0EA5E9] border border-sky-100 text-xs rounded-full font-normal">
                                                         {post.category.name}
                                                     </Badge>
                                                 ) : (
@@ -211,7 +211,7 @@ export default function AdminBlogIndex({ posts, categories, filters }: Props) {
                                                         <Button
                                                             size="sm"
                                                             variant="ghost"
-                                                            className="h-8 w-8 p-0 text-gray-400 hover:text-[#2563EB] hover:bg-blue-50"
+                                                            className="h-8 w-8 p-0 text-gray-400 hover:text-[#0EA5E9] hover:bg-sky-50"
                                                             title="Edit"
                                                         >
                                                             <Pencil className="h-3.5 w-3.5" />
@@ -267,8 +267,8 @@ export default function AdminBlogIndex({ posts, categories, filters }: Props) {
                                                 className="w-12 h-9 object-cover rounded-lg flex-shrink-0"
                                             />
                                         ) : (
-                                            <div className="w-12 h-9 rounded-lg bg-gradient-to-br from-blue-50 to-indigo-100 flex items-center justify-center flex-shrink-0">
-                                                <FileText className="h-4 w-4 text-blue-300" />
+                                            <div className="w-12 h-9 rounded-lg bg-gradient-to-br from-sky-50 to-sky-100 flex items-center justify-center flex-shrink-0">
+                                                <FileText className="h-4 w-4 text-sky-300" />
                                             </div>
                                         )}
                                         <div className="flex-1 min-w-0">
@@ -283,7 +283,7 @@ export default function AdminBlogIndex({ posts, categories, filters }: Props) {
                                                     </Badge>
                                                 )}
                                                 {post.category && (
-                                                    <Badge className="bg-blue-50 text-[#2563EB] border border-blue-100 text-xs rounded-full">
+                                                    <Badge className="bg-sky-50 text-[#0EA5E9] border border-sky-100 text-xs rounded-full">
                                                         {post.category.name}
                                                     </Badge>
                                                 )}
@@ -295,7 +295,7 @@ export default function AdminBlogIndex({ posts, categories, filters }: Props) {
                                         </div>
                                         <div className="flex items-center gap-1 flex-shrink-0">
                                             <Link href={`/admin/blog/${post.id}/edit`}>
-                                                <Button size="sm" variant="ghost" className="h-8 w-8 p-0 text-gray-400 hover:text-[#2563EB]">
+                                                <Button size="sm" variant="ghost" className="h-8 w-8 p-0 text-gray-400 hover:text-[#0EA5E9]">
                                                     <Pencil className="h-3.5 w-3.5" />
                                                 </Button>
                                             </Link>
@@ -344,8 +344,8 @@ export default function AdminBlogIndex({ posts, categories, filters }: Props) {
                                 href={link.url}
                                 className={`inline-flex items-center justify-center w-9 h-9 rounded-lg text-sm font-medium transition-colors ${
                                     link.active
-                                        ? 'bg-[#2563EB] text-white shadow-sm'
-                                        : 'bg-white border border-gray-200 text-[#0F172A]/70 hover:border-[#2563EB] hover:text-[#2563EB]'
+                                        ? 'bg-[#0EA5E9] text-white shadow-sm'
+                                        : 'bg-white border border-gray-200 text-[#0F172A]/70 hover:border-[#0EA5E9] hover:text-[#0EA5E9]'
                                 }`}
                             >
                                 {isPrev ? <ChevronLeft className="h-4 w-4" /> : isNext ? <ChevronRight className="h-4 w-4" /> : rawLabel}
